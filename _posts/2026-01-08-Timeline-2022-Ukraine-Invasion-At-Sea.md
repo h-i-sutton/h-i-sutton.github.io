@@ -301,60 +301,60 @@ Dec 30: Russian appointed Governor of Sevastopol, Mikhail Razvozhayev, reported 
 
 ## 2024
 
-Jan 19: Russia launches a P-35 (SS-N-3B SEPAL) supersonic anti-ship missile against Ukraine for the first time. Possibly launched from a legacy hardened site near Sevastopol.  
+Jan 19 2024: Russia launches a P-35 (SS-N-3B SEPAL) supersonic anti-ship missile against Ukraine for the first time. Possibly launched from a legacy hardened site near Sevastopol.  
 
-Jan 24: Ukrainian underwater drone (AUV) project Fury revealed to public.  
+Jan 24 2024: Ukrainian underwater drone (AUV) project Fury revealed to public.  
 
-Jan 31: Ukraine's HUR attacks Russian Navy TARANTUL Class missile corvette Ivanovets with USVs in vicinity of Lake Donuzlav, Crimea. Vessel sunk.   
+Jan 31 2024: Ukraine's HUR attacks Russian Navy TARANTUL Class missile corvette Ivanovets with USVs in vicinity of Lake Donuzlav, Crimea. Vessel sunk.   
 
-Jan - Feb: Russian warships in Sevastopol increasingly using camouflage netting to break up their profile. This is in addition to widespread application of 'deceptive' camouflage.   
+Jan - Feb 2024: Russian warships in Sevastopol increasingly using camouflage netting to break up their profile. This is in addition to widespread application of 'deceptive' camouflage.   
 
-Feb 9: Reported attempted attack by 3 or more Ukrainian "Semi-submersible unmanned boats" (USVs) on a Russian "civilian transport ships" in Southwestern Black Sea.   
+Feb 9 2024: Reported attempted attack by 3 or more Ukrainian "Semi-submersible unmanned boats" (USVs) on a Russian "civilian transport ships" in Southwestern Black Sea.   
 
-Feb 14: Ukraine's HUR attacks Russian Navy ROPUCHA Class landing ship *Caesar Kunikov* with USVs on the southern coast of Crimea. Vessel sunk.   
+Feb 14 2024: Ukraine's HUR attacks Russian Navy ROPUCHA Class landing ship *Caesar Kunikov* with USVs on the southern coast of Crimea. Vessel sunk.   
 
 ![Ukrainian attacks sink Russian warships near Crimea](/images/Russia-Ukraine-USV-Attacks-Sinking-2024.jpg)  
 *Successful attacks by Ukrainian HUR Group-13 operated USVs on TARANTUL Class missile corvette Ivanovets (left) and ROPUCHA Class landing ship Caesar Kunikov (right).*  
 
-Feb 15: Reports that the commander of Russia's Black Sea Fleet (BSF), Admiral Viktor Sokolov, is removed from his post. His deputy, Vice Admiral Sergei Pinchuk, likely takes command. This will be the second change in command of the BSF since the full-scale invasion began.   
+Feb 15 2024: Reports that the commander of Russia's Black Sea Fleet (BSF), Admiral Viktor Sokolov, is removed from his post. His deputy, Vice Admiral Sergei Pinchuk, likely takes command. This will be the second change in command of the BSF since the full-scale invasion began.   
 
-Mar 4: Ukrainian HUR used USVs to attack Russian Navy Project 22160 Patrol Ship *Sergey Kotov* in southern approaches to Kerch Bridge. Vessel sinks Mar 5. Four USVs were observed in the Black Sea the previous day by the merchant vessel 'Ella', likely the same group.  
+Mar 4 2024: Ukrainian HUR used USVs to attack Russian Navy Project 22160 Patrol Ship *Sergey Kotov* in southern approaches to Kerch Bridge. Vessel sinks Mar 5. Four USVs were observed in the Black Sea the previous day by the merchant vessel 'Ella', likely the same group.  
 
-Mar 6: Ukraine's SBU reveals the improved Sea Baby USV, with first public vessel named *Avdiivka*.  
+Mar 6 2024: Ukraine's SBU reveals the improved Sea Baby USV, with first public vessel named *Avdiivka*.  
 
-Mar 9: Video of likely Lancet strike on Ukrainian Project 1176 landing craft L434 *Svatove* at Berezans'kyi Liman, Mykolaiv Oblast, Ukraine.   
+Mar 9 2024: Video of likely Lancet strike on Ukrainian Project 1176 landing craft L434 *Svatove* at Berezans'kyi Liman, Mykolaiv Oblast, Ukraine.   
 
-Mar 10: Reports that head of the Russian Navy, Admiral N.Evmenov, resigned (or was dismissed). Admiral A.Moiseev, head of the Northern Fleet, was promoted in his place.   
+Mar 10 2024: Reports that head of the Russian Navy, Admiral N.Evmenov, resigned (or was dismissed). Admiral A.Moiseev, head of the Northern Fleet, was promoted in his place.   
 
-Mar 11: Ukrainian strike on Russian listening post on a grounded ship on Yanushiv Island, on the southern shore of the Dniprovska Gulf.  
+Mar 11 2024: Ukrainian strike on Russian listening post on a grounded ship on Yanushiv Island, on the southern shore of the Dniprovska Gulf.  
 
-Mar: Russian ships of the 'Syrian Express' between Tartus and Novorossiysk turn back from Bosporus passage and instead take long way around via Baltic. Subsequently merchant ships heading to Novorossiysk take indirect routes and often avoid AIS.   
+Mar 2024: Russian ships of the 'Syrian Express' between Tartus and Novorossiysk turn back from Bosporus passage and instead take long way around via Baltic. Subsequently merchant ships heading to Novorossiysk take indirect routes and often avoid AIS.   
 
-Mar 17: Russian minister of defense Sergei Shoigu inspects Black Sea Fleet, directing then to increase defenses against maritime drones (USVs).   
+Mar 17 2024: Russian minister of defense Sergei Shoigu inspects Black Sea Fleet, directing then to increase defenses against maritime drones (USVs).   
 
-Mar 18-20: Videos of a Ukrainian boats being struck by a Russian Lancet loitering munition on the Dnieper river. One likely a Project 205P STENKA Class. Results unclear.  
+Mar 18-20 2024: Videos of a Ukrainian boats being struck by a Russian Lancet loitering munition on the Dnieper river. One likely a Project 205P STENKA Class. Results unclear.  
 
-Mar 20: Russian Ministry of Defense announces creation of the Dnieper ('Dnepr') River Flotilla.  
+Mar 20 2024: Russian Ministry of Defense announces creation of the Dnieper ('Dnepr') River Flotilla.  
 
-Mar 23: Ukrainian air raid on Sevastopol, Crimea. Reports suggest that three Russian Navy Pr.775 ROPUCHA Class landing ships, Yamal, Azov, and Konstantin Olshanskyi were hit by missiles, plus the Yuri Ivanov class intelligence ship Ivan Khurs. Missiles possibly a mix of Storm Shadow/SCALP and Neptune. Shore infrastructure and air base also hit.  
+Mar 23 2024: Ukrainian air raid on Sevastopol, Crimea. Reports suggest that three Russian Navy Pr.775 ROPUCHA Class landing ships, Yamal, Azov, and Konstantin Olshanskyi were hit by missiles, plus the Yuri Ivanov class intelligence ship Ivan Khurs. Missiles possibly a mix of Storm Shadow/SCALP and Neptune. Shore infrastructure and air base also hit.  
 
-Apr 3: USV discovered in Romanian waters, capsized. It was an AM-800 RHIB with a P-20 STYX warhead. Attributed to Ukraine but unconfirmed.  
+Apr 3 2024: USV discovered in Romanian waters, capsized. It was an AM-800 RHIB with a P-20 STYX warhead. Attributed to Ukraine but unconfirmed.  
 
-Apr 7: Ukraine's HUR claim fire aboard Pr.21631 Buyan-M corvette "Serpukhov" at Baltiysk, Kaliningrad on Baltic, was sabotage.  
+Apr 7 2024: Ukraine's HUR claim fire aboard Pr.21631 Buyan-M corvette "Serpukhov" at Baltiysk, Kaliningrad on Baltic, was sabotage.  
 
-Apr 21: Ukrainian Neptune missile strike on Russian naval base at Sevastopol in Crimea reportedly damaged the submarine support ship Kommuna.   
+Apr 21 2024: Ukrainian Neptune missile strike on Russian naval base at Sevastopol in Crimea reportedly damaged the submarine support ship Kommuna.   
 
-May 6: Ukrainian HUR used USVs to attack Russian Navy vessels in Chornomors'ke. 1 boat hit.  
+May 6 2024: Ukrainian HUR used USVs to attack Russian Navy vessels in Chornomors'ke. 1 boat hit.  
 
-May 6: Videos shared on Russian social media show a Ukrainian USV armed with AA-11 ARCHER missiles as 'FrankenSAM'. USV destroyed by fire from helicopter.  
+May 6 2024: Videos shared on Russian social media show a Ukrainian USV armed with AA-11 ARCHER missiles as 'FrankenSAM'. USV destroyed by fire from helicopter.  
 
-May 19: Russian Navy Pr.22800 Karakurt class missile corvette "Tsiklon" destroyed by Ukrainian missiles, likely ATACMS, in Sevastopol. Initial reports misidentified it as a minesweeper.   
+May 19 2024: Russian Navy Pr.22800 Karakurt class missile corvette "Tsiklon" destroyed by Ukrainian missiles, likely ATACMS, in Sevastopol. Initial reports misidentified it as a minesweeper.   
 
-May 29: Footage of a Ukrainian Magura V5 USV being hit by an FPV drone shared on Russian social media. This is the first evidence of this long-expected tactic.   
+May 29 2024: Footage of a Ukrainian Magura V5 USV being hit by an FPV drone shared on Russian social media. This is the first evidence of this long-expected tactic.   
 
-May 29: Ukrainian ATACMS missiles damage two rail ferries in Kerch. These ferries were used by Russia to ship fuel and ammunition to Crimea to avoid it going over the Kerch Bridge.   
+May 29 2024: Ukrainian ATACMS missiles damage two rail ferries in Kerch. These ferries were used by Russia to ship fuel and ammunition to Crimea to avoid it going over the Kerch Bridge.   
 
-May 30: Ukrainian HUR used Magura USVs to attack Russian Navy vessels in Chornomors'ke. 2 KS-701 Tunets boats hit. One Magura was engaged by helicopters. Russian sources also released footage of a Magura being hit by an FPV drone, possibly in a separate mission.  
+May 30 2024: Ukrainian HUR used Magura USVs to attack Russian Navy vessels in Chornomors'ke. 2 KS-701 Tunets boats hit. One Magura was engaged by helicopters. Russian sources also released footage of a Magura being hit by an FPV drone, possibly in a separate mission.  
 
 ![Ukrainian Magura V5 USV being hit by an FPV drone](/images/Ukraine-USV-Magura-20240529.jpg)  
 *Ukrainian Magura V5 USV being hit by an FPV drone shared on Russian social media*  
@@ -362,217 +362,217 @@ May 30: Ukrainian HUR used Magura USVs to attack Russian Navy vessels in Chornom
 ![Ukrainian attacks sink Russian boats in Crimea](/images/Ukraine-USV-Magura-20240530.jpg)  
 *Magura V5 USVs attack Russian vessels at Chornomors'ke. Engaged by a Russian Mi-24 HIND (left), approaching a KS-701 Tunets boat (center), and impact (right).*  
 
-May - Jun: Russian Navy moves damaged Pr.636.3 Improved KILO Class submarine *Rostov-on-Don* (B-237) from dry dock in Sevastopol to smaller dock further in the port.  
+May - Jun 2024: Russian Navy moves damaged Pr.636.3 Improved KILO Class submarine *Rostov-on-Don* (B-237) from dry dock in Sevastopol to smaller dock further in the port.  
 
-Jun 1: Russian Navy Pr.636.3 Improved KILO Class submarines likely involved in launching Kalibr cruise missiles from Black Sea at targets in Ukraine.  
+Jun 1 2024: Russian Navy Pr.636.3 Improved KILO Class submarines likely involved in launching Kalibr cruise missiles from Black Sea at targets in Ukraine.  
 
-June 6: Ukrainian HUR Magura V5 USVs pass through/over boom defenses at Morskoy Spetsializirovannyy Port, Chernomorsk, and destroy the tug *Saturn* (Gousan-5).   
+June 6 2024: Ukrainian HUR Magura V5 USVs pass through/over boom defenses at Morskoy Spetsializirovannyy Port, Chernomorsk, and destroy the tug *Saturn* (Gousan-5).   
 
-June 21: Russian sources report the downing of a Ka-29 HELIX-B helicopter while it was engaging Ukrainian USVs. Possibly shot down in red-on-red incident. Suggestion is that Ukraine launched UAVs which caused Russian air defenses to launch, thus engineering the outcome.   
+June 21 2024: Russian sources report the downing of a Ka-29 HELIX-B helicopter while it was engaging Ukrainian USVs. Possibly shot down in red-on-red incident. Suggestion is that Ukraine launched UAVs which caused Russian air defenses to launch, thus engineering the outcome.   
 
-July 3: Ukrainian HUR attack on Novorossiysk using Magura USVs.  
+July 3 2024: Ukrainian HUR attack on Novorossiysk using Magura USVs.  
 
-Julz 12: Imagery circulated on social media by 'Atesh' suggests Russian ROPUCHA and ALLIGATOR class landing Ships laid moored naval mines in approaches to Novorossiysk. Unclear what these are intended to defend against.  
+Julz 12 2024: Imagery circulated on social media by 'Atesh' suggests Russian ROPUCHA and ALLIGATOR class landing Ships laid moored naval mines in approaches to Novorossiysk. Unclear what these are intended to defend against.  
 
-July 17: Ukrainian SBU attack Russian base at Lake Donuzlav with Mamai USVs. One, possibly more, KS-701 "Tunets" boat was destroyed.   
+July 17 2024: Ukrainian SBU attack Russian base at Lake Donuzlav with Mamai USVs. One, possibly more, KS-701 "Tunets" boat was destroyed.   
 
-July 23: Attack on Kerch strait ferries by Ukrainian UAVs. The rail ferry "Slavyanin" hit in the port Kavkaz.  
+July 23 2024: Attack on Kerch strait ferries by Ukrainian UAVs. The rail ferry "Slavyanin" hit in the port Kavkaz.  
 
-July 25: Ukrainian weaponized Yamaha Waverunner FX jet ski found on Turkish beach near Istanbul.
+July 25 2024: Ukrainian weaponized Yamaha Waverunner FX jet ski found on Turkish beach near Istanbul.
 
   
 
 ## Kursk Phase
 
-Jul - Aug: Russia continues to repeatedly target Ukrainian ports and naval bases, scoring some hits.  
+Jul - Aug 2024: Russia continues to repeatedly target Ukrainian ports and naval bases, scoring some hits.  
 
-Aug 3: Ukraine hits already damaged Russian Navy Pr.636.3 Improved KILO Class submarine *Rostov-on-Don* (B-237) with an ATACMS in Sevastopol. In days after, a decoy submarine is added to the location. *Rostov-on-Don* likely still afloat but seriously damaged.  
+Aug 3 2024: Ukraine hits already damaged Russian Navy Pr.636.3 Improved KILO Class submarine *Rostov-on-Don* (B-237) with an ATACMS in Sevastopol. In days after, a decoy submarine is added to the location. *Rostov-on-Don* likely still afloat but seriously damaged.  
 
-Aug 9-10: Ukrainian USV struck gas platform MSP-17 (МСП-17) at 45.25826°, 31.6733°. Reportedly Russian forces had installed a GPS spoofing or jamming system on the rig. Afterwards the rig remained burning.  
+Aug 9-10 2024: Ukrainian USV struck gas platform MSP-17 (МСП-17) at 45.25826°, 31.6733°. Reportedly Russian forces had installed a GPS spoofing or jamming system on the rig. Afterwards the rig remained burning.  
 
-Aug 14: Evidence that Russia deployed a decoy KILO Class submarine in Sevastopol next to the wreck of Rostov on Don which was destroyed previously. The decoy was deployed after the submarine was hit.  
+Aug 14 2024: Evidence that Russia deployed a decoy KILO Class submarine in Sevastopol next to the wreck of Rostov on Don which was destroyed previously. The decoy was deployed after the submarine was hit.  
 
-Aug 16-17: Ukrainian raids on Crimea with USVs and missiles. Ferries at Kerch among the targets.   
+Aug 16-17 2024: Ukrainian raids on Crimea with USVs and missiles. Ferries at Kerch among the targets.   
 
-Aug 22: Ukraine destroys Russian train ferry *Conro Trader* in the port of Kavkaz, Kerch Strait, with P-360 "Neptune" missile.  
+Aug 22 2024: Ukraine destroys Russian train ferry *Conro Trader* in the port of Kavkaz, Kerch Strait, with P-360 "Neptune" missile.  
 
-Aug 23-24: Russia strikes Snake Island with 4 x AS-4 KITCHEN (X-22) missiles.   
+Aug 23-24 2024: Russia strikes Snake Island with 4 x AS-4 KITCHEN (X-22) missiles.   
 
-Aug 29: Russian strike on Odesa destroyed Ukrainian Navy auxiliary A540 '*Chygirin*'.   
+Aug 29 2024: Russian strike on Odesa destroyed Ukrainian Navy auxiliary A540 '*Chygirin*'.   
 
-Sep 4-5: Ukrainian attack on Novorossiysk with USVs.  
+Sep 4-5 2024: Ukrainian attack on Novorossiysk with USVs.  
 
-Sep 11: Russian Su-30 FLANKER jet shot down by Ukrainian HUR with MANPADS east of line of gas platforms in NW Black Sea. The aircraft was highly likely engaged in attacks on the gas platforms with AS-15 KRYPTON missiles.  
+Sep 11 2024: Russian Su-30 FLANKER jet shot down by Ukrainian HUR with MANPADS east of line of gas platforms in NW Black Sea. The aircraft was highly likely engaged in attacks on the gas platforms with AS-15 KRYPTON missiles.  
 
-Sep 11: Grain ship MV Aya hit by Russian AS-4 KITCHEN (X-22) missile in Black Sea, south of Snake Island in Romanian EEZ.   
+Sep 11 2024: Grain ship MV Aya hit by Russian AS-4 KITCHEN (X-22) missile in Black Sea, south of Snake Island in Romanian EEZ.   
 
-Sep: Russian Navy practices evacuating Novorossiysk in response to Ukrainian air attack. Drills are carried out (at least) on Sep 11 and Sep 14. In the latter literally every ship in the naval port is evacuated.   
+Sep 2024: Russian Navy practices evacuating Novorossiysk in response to Ukrainian air attack. Drills are carried out (at least) on Sep 11 and Sep 14. In the latter literally every ship in the naval port is evacuated.   
 
-Sep: Missile attacks on Odesa have been continuing daily. On September 20 the merchant ship Golden Lion is damaged. Russian MoD implies that the ship was supplying arms to Ukraine (which I do not consider credible but mention for completeness). By October it appears likely that the attacks have shifted to include deliberately targeting merchant ships and civilian infrastructure.  
+Sep 2024: Missile attacks on Odesa have been continuing daily. On September 20 the merchant ship Golden Lion is damaged. Russian MoD implies that the ship was supplying arms to Ukraine (which I do not consider credible but mention for completeness). By October it appears likely that the attacks have shifted to include deliberately targeting merchant ships and civilian infrastructure.  
 
-Sep: Russian defenses at Kerch Bridge being steadily increased.  
+Sep 2024: Russian defenses at Kerch Bridge being steadily increased.  
 
-Sep-Oct: Iranian arms shipments to Ukraine via Caspian Sea highly likely to have included close range ballistic missiles (CRBM).   
+Sep-Oct 2024: Iranian arms shipments to Ukraine via Caspian Sea highly likely to have included close range ballistic missiles (CRBM).   
 
-Oct 7: Ukraine's HUR claim to have sabotaged the Russian Navy Pr.12700 Alexandrit Class minehunter *Aleksandr Obukhov* in Baltic. Propulsion reportedly damaged.  
+Oct 7 2024: Ukraine's HUR claim to have sabotaged the Russian Navy Pr.12700 Alexandrit Class minehunter *Aleksandr Obukhov* in Baltic. Propulsion reportedly damaged.  
 
-Oct 7: Russian linked ship *Newnew Polar Bear* breaks the Balticconnector natural gas pipeline and telecommunication cables in the Baltic. This is seen as hybrid warfare by Russia in relation to the war in Ukraine.  
+Oct 7 2024: Russian linked ship *Newnew Polar Bear* breaks the Balticconnector natural gas pipeline and telecommunication cables in the Baltic. This is seen as hybrid warfare by Russia in relation to the war in Ukraine.  
 
-Oct 16: Russian MoD releases video showing captured Ukrainian HUR Magura USV being used as a training target for FPV drone crews.   
+Oct 16 2024: Russian MoD releases video showing captured Ukrainian HUR Magura USV being used as a training target for FPV drone crews.   
 
-Mid Oct: Russia reportedly using Pacific Fleet LSTs to transport North Korean troops, destined for the war in Ukraine, from North Korea to Russian far east.  
+Mid Oct: 2024 Russia reportedly using Pacific Fleet LSTs to transport North Korean troops, destined for the war in Ukraine, from North Korea to Russian far east.  
 
-Oct 21 or 22: Another gas platform in Black Sea (vicinity 45.34505, 31.86367) observed burning. Rig continues to burn afterwards.  
+Oct 21 or 22 2024: Another gas platform in Black Sea (vicinity 45.34505, 31.86367) observed burning. Rig continues to burn afterwards.  
 
   
 
 ## Winter Of Discomfort
 
-Nov 6: Ukrainian 'Foxbat' OWA-UAVs attack Russian naval base at Kaspiysk in Black Sea. One impact on the pier observed. 2 x GEPARD Class frigates reportedly lightly damaged in raid . Naval vessels dispersed to open water.  
+Nov 6 2024: Ukrainian 'Foxbat' OWA-UAVs attack Russian naval base at Kaspiysk in Black Sea. One impact on the pier observed. 2 x GEPARD Class frigates reportedly lightly damaged in raid . Naval vessels dispersed to open water.  
 
 ![At least two Ukrainian 'Foxbat' OWA-UAVs attack Russian naval base in Caspian](/images/Ukraine-Russia-Strike-Kaspiysk-20241106.jpg)  
 *2 screenshots of the same attack from different angles, showing a Ukrainian 'Foxbat' OWA-UAV appearing to narrowly miss the TARANTAL Class corvette R-101 Stupinets at Kaspiysk on Nov 6 2024.*  
 
-Nov 17: Russian linked Chinese ship *Yi Peng 3* breaks the BCS East-West Interlink and C-Lion1 fibre-optic cables in the Baltic Sea. This is seen as hybrid warfare by Russia in relation to the war in Ukraine.  
+Nov 17 2024: Russian linked Chinese ship *Yi Peng 3* breaks the BCS East-West Interlink and C-Lion1 fibre-optic cables in the Baltic Sea. This is seen as hybrid warfare by Russia in relation to the war in Ukraine.  
 
-Nov 28: Russia increases missile and drone raids on Ukraine reportedly targeting power infrastructure. On the Nov 28 raid 28 Kalibr cruise missiles are launched by the Black Sea Fleet. The number launched suggests 3 warships and 1 submarine involved.  
+Nov 28 2024: Russia increases missile and drone raids on Ukraine reportedly targeting power infrastructure. On the Nov 28 raid 28 Kalibr cruise missiles are launched by the Black Sea Fleet. The number launched suggests 3 warships and 1 submarine involved.  
 
-Dec 5-6: Sea Baby marine drones (USVs) operated by Ukraine's SBU attack Kerch bridge. Attack unsuccessful. Russian forces engage with helicopters, fast jets and assault boats. The Sea Baby's are seen with remote weapons stations (RWS) for the first time.  
+Dec 5-6 2024: Sea Baby marine drones (USVs) operated by Ukraine's SBU attack Kerch bridge. Attack unsuccessful. Russian forces engage with helicopters, fast jets and assault boats. The Sea Baby's are seen with remote weapons stations (RWS) for the first time.  
 
-Dec 6-7: Ukrainian Navy (VMS ZSU) USVs attack Russian positions on gas platforms in Black Sea. USVs launch FPV drones and lay explosive charges.  
+Dec 6-7 2024: Ukrainian Navy (VMS ZSU) USVs attack Russian positions on gas platforms in Black Sea. USVs launch FPV drones and lay explosive charges.  
 
 ![Ukrainian USVs](/images/Ukraine-Russia-USVs-Dec2024.jpg)  
 *Left: Dec 5, Sea Baby USV engages a Russian FLANKER fighter with its onboard machine gun. Right: FPV drone's eye view of Ukrainian Navy USV as it lifts off to attack a gas platform in Black Sea, Dec 6.*  
 
-Mid Dec: In Mediterranean, the fall of the Assad regime in Syria leads to Russia withdrawing troops and equipment from the country. The future of the Russian naval base at Tartus is in question. This distracts and disrupts logistics, placing strain on the Russian Navy.   
+Mid Dec 2024: In Mediterranean, the fall of the Assad regime in Syria leads to Russia withdrawing troops and equipment from the country. The future of the Russian naval base at Tartus is in question. This distracts and disrupts logistics, placing strain on the Russian Navy.   
 
-Dec 15: A gale in eastern Black Sea leads to 3 Russian vessels sinking or being written off. 2 tankers, Volgoneft 212 and Volgoneft 239 are lost resulting in approximately 3,700 tons of oil spill. A floating crane capsized off Yalta on Crimea's southern coast. The bad weather appears to have caused some of the barge defensive lines at the Kerch Bridge to break. The main boom defenses seem less affected.  
+Dec 15 2024: A gale in eastern Black Sea leads to 3 Russian vessels sinking or being written off. 2 tankers, Volgoneft 212 and Volgoneft 239 are lost resulting in approximately 3,700 tons of oil spill. A floating crane capsized off Yalta on Crimea's southern coast. The bad weather appears to have caused some of the barge defensive lines at the Kerch Bridge to break. The main boom defenses seem less affected.  
 
-Dec 17: A third tanker, Volgoneft 109, experiences a similar emergency on the Sea of Azov side of Kerch, possibly sunk.   
+Dec 17 2024: A third tanker, Volgoneft 109, experiences a similar emergency on the Sea of Azov side of Kerch, possibly sunk.   
 
-Mid-Late Dec: Russian warships absent from port of Tartus, but remain off Syrian coast. 3 landing ships and 2 sealift vessels appear to be heading to Tartus to pick up remaining Russian Forces and equipment.  
+Mid-Late Dec 2024: Russian warships absent from port of Tartus, but remain off Syrian coast. 3 landing ships and 2 sealift vessels appear to be heading to Tartus to pick up remaining Russian Forces and equipment.  
 
-Dec 23: Russian controlled (ex-Ukrainian) support ship Fedor Uryupin hit by Ukrainian OWA-UAV in Chernomorskoye, northern Crimea. Ship damaged.  
+Dec 23 2024: Russian controlled (ex-Ukrainian) support ship Fedor Uryupin hit by Ukrainian OWA-UAV in Chernomorskoye, northern Crimea. Ship damaged.  
 
-Dec 23: Russian government sealift ship *Ursa Major* suffered 3 explosions in engine room and sank in Western Mediterranean. Ship was carrying large port cranes with declared destination of Vladivostok. Likely the result of sabotage.  
+Dec 23 2024: Russian government sealift ship *Ursa Major* suffered 3 explosions in engine room and sank in Western Mediterranean. Ship was carrying large port cranes with declared destination of Vladivostok. Likely the result of sabotage.  
 
-Dec 25: Russian 'Shadow Fleet' tanker *Eagle S* damages the Estlink 2 power cable between Finland and Estonia. Together with the outwardly similar *Newnew Polar Bear* and *Yi Peng 3* incidents this is widely seen as confirmation of a deliberate hybrid warfare by Russia in relation to the war in Ukraine.  
+Dec 25 2024: Russian 'Shadow Fleet' tanker *Eagle S* damages the Estlink 2 power cable between Finland and Estonia. Together with the outwardly similar *Newnew Polar Bear* and *Yi Peng 3* incidents this is widely seen as confirmation of a deliberate hybrid warfare by Russia in relation to the war in Ukraine.  
 
-Dec 26: Finnish authorities board Cook Island flagged tanker Eagle S (IMO: 9329760) on suspicion of deliberately attacking an undersea power cable connecting Finland and Estonia the previous day. Should be viewed in context of hybrid warfare.   
+Dec 26 2024: Finnish authorities board Cook Island flagged tanker Eagle S (IMO: 9329760) on suspicion of deliberately attacking an undersea power cable connecting Finland and Estonia the previous day. Should be viewed in context of hybrid warfare.   
 
-Dec 31: Ukrainian HUR Magura uncrewed surface vessels (USVs) down two helicopter with an AA-11 ARCHER 'Sea Dragon' missiles and damage a third. This is the first time in history that a USV has shot down an aircraft in combat.  
+Dec 31 2024: Ukrainian HUR Magura uncrewed surface vessels (USVs) down two helicopter with an AA-11 ARCHER 'Sea Dragon' missiles and damage a third. This is the first time in history that a USV has shot down an aircraft in combat.  
 
 ## 2025
 
-Early Jan: Following the loss of Tartus naval base in Syria, Russia withdraws its KILO Class submarine from the Mediterrean. Some warships still present outside Tartus. Sealift ship *Sparta* waiting outside port to pick up military equipment. By late January the equipment has largely been retrieved and the entire fleet vacates the Mediterrean.   
+Early Jan 2025: Following the loss of Tartus naval base in Syria, Russia withdraws its KILO Class submarine from the Mediterrean. Some warships still present outside Tartus. Sealift ship *Sparta* waiting outside port to pick up military equipment. By late January the equipment has largely been retrieved and the entire fleet vacates the Mediterrean.   
 
-Jan 6: Ukrainian Navy (VMS ZSU) USVs use FPV drones to destroy 3 Russian air defense systems near Skadovs'k, north of Crimea.   
+Jan 6 2025: Ukrainian Navy (VMS ZSU) USVs use FPV drones to destroy 3 Russian air defense systems near Skadovs'k, north of Crimea.   
 
-Jan 22: United Kingdom announces the development of two new USV types for Ukraine. The Wasp and Snapper.   
+Jan 22 2025: United Kingdom announces the development of two new USV types for Ukraine. The Wasp and Snapper.   
 
-Late Jan: Small boat actions on the Dnipro River continue, including the use of shallow-water mines.  
+Late Jan 2025: Small boat actions on the Dnipro River continue, including the use of shallow-water mines.  
 
-Jan- Feb: increased European focus on restricting Russian Shadow Fleet, with focus on Baltic.  
+Jan- Feb 2025: increased European focus on restricting Russian Shadow Fleet, with focus on Baltic.  
 
-Feb 8-9: Antigua Barbuda flagged oil tanker Koala (IMO: 9234642) reportedly hit with 3 limpet mines in Ust-Luga outside St. Petersburg, Russia on the Baltic Sea.  
+Feb 8-9 2025: Antigua Barbuda flagged oil tanker Koala (IMO: 9234642) reportedly hit with 3 limpet mines in Ust-Luga outside St. Petersburg, Russia on the Baltic Sea.  
 
-Feb 14: Greek linked tanker Seajewel (IMO: 9388807) struck by limpet mines off Savona. Linked ship Searcharm (IMO: 9773765) previously hit in similar fashion. Attacks unattributed but linked to war in Ukraine.  
+Feb 14 2025: Greek linked tanker Seajewel (IMO: 9388807) struck by limpet mines off Savona. Linked ship Searcharm (IMO: 9773765) previously hit in similar fashion. Attacks unattributed but linked to war in Ukraine.  
 
-Mar 1: Russian ballistic missiles, likely Iskander, target civilian cargo vessels docked in Odesa. Some damage sustained by MV Levante F.   
+Mar 1 2025: Russian ballistic missiles, likely Iskander, target civilian cargo vessels docked in Odesa. Some damage sustained by MV Levante F.   
 
-Mar 8: Ukrainian strikes on coastal targets continue. Ukrainian 'Seawolf' uncrewed surface vessels (USVs) use FPV drones to strike Russian air defence vehicles in Crimea.  
+Mar 8 2025: Ukrainian strikes on coastal targets continue. Ukrainian 'Seawolf' uncrewed surface vessels (USVs) use FPV drones to strike Russian air defence vehicles in Crimea.  
 
-Mar 18: Ukraine's HUR released compiled imagery of strikes coastal targets on Crimea with FPV drones launched from uncrewed surface vessels (USVs).   
+Mar 18 2025: Ukraine's HUR released compiled imagery of strikes coastal targets on Crimea with FPV drones launched from uncrewed surface vessels (USVs).   
 
 ## The insincere peace talks phase
 
-Mar: Attempts by United States to broker a ceasefire, including one in the Black Sea, falter. No change. Russia increases intensity of attacks on Ukraine including Kalibr cruise missile launches, possibly from submarines (which are observed deployed more than warships).  
+Mar 2025: Attempts by United States to broker a ceasefire, including one in the Black Sea, falter. No change. Russia increases intensity of attacks on Ukraine including Kalibr cruise missile launches, possibly from submarines (which are observed deployed more than warships).  
 
-Late Mar: Russia increases anti-USV defenses at shipyard in Kerch where an Pr.23900 IVAN ROGOV class amphibious carrier (LHD) is under construction.  
+Late Mar 2025: Russia increases anti-USV defenses at shipyard in Kerch where an Pr.23900 IVAN ROGOV class amphibious carrier (LHD) is under construction.  
 
-Apr 23: Russian warships in Novorossiysk observed dispersing to defend against air attack. Ships return later.  
+Apr 23 2025: Russian warships in Novorossiysk observed dispersing to defend against air attack. Ships return later.  
 
-Apr 26: Russian forces seize a scientific research buoy in Baltic. The buoy belonged to Institute of Marine Systems at Tallinn University of Technology, Estonia.  
+Apr 26 2025: Russian forces seize a scientific research buoy in Baltic. The buoy belonged to Institute of Marine Systems at Tallinn University of Technology, Estonia.  
 
-May 2: Ukraine's HUR shoot down an Su-30 FLANKER fighter near Novorossiysk with a Sidewinder missile launched from a Magura V7 USV.  
+May 2 2025: Ukraine's HUR shoot down an Su-30 FLANKER fighter near Novorossiysk with a Sidewinder missile launched from a Magura V7 USV.  
 
-May 3: A second FLANKER is shot down. Fewer details, but likely by an SBU operated Sea Wolf USV west of Crimea using an AA-11 ARCHER missile.   
+May 3 2025: A second FLANKER is shot down. Fewer details, but likely by an SBU operated Sea Wolf USV west of Crimea using an AA-11 ARCHER missile.   
 
-May 9: Russia holds victory day parade in Moscow.  
+May 9 2025: Russia holds victory day parade in Moscow.  
 
-May 10: Russian oceanographic ship 'Atlantis' (K-1704 'Atlantida', IMO 8607000), operating with the Russian Federal Agency for Fishery (Rosrybolovstvo), was attacked off Mozambique on Africa's eastern coast. Likely **unrelated to Ukraine War**  
+May 10 2025: Russian oceanographic ship 'Atlantis' (K-1704 'Atlantida', IMO 8607000), operating with the Russian Federal Agency for Fishery (Rosrybolovstvo), was attacked off Mozambique on Africa's eastern coast. Likely **unrelated to Ukraine War**  
 
-Mid May: European states continue to disrupt the operations of Russia's 'Shadow fleet', with Russia escalating threats of military action. On May 13 Estonia attempted to board an unflagged shadow fleet vessel, Jaguar, but Russia responded by buzzing law enforcement vessel with a FLANKER fighter. On May 18 Russia detained the Greek-owned Liberian-flagged oil tanker Green Admire (later released).
+Mid May 2025: European states continue to disrupt the operations of Russia's 'Shadow fleet', with Russia escalating threats of military action. On May 13 Estonia attempted to board an unflagged shadow fleet vessel, Jaguar, but Russia responded by buzzing law enforcement vessel with a FLANKER fighter. On May 18 Russia detained the Greek-owned Liberian-flagged oil tanker Green Admire (later released).
 
-May 18: Ukraine's SBU struck a Russian radar system and an ammunition cache on the gas platforms in the Black Sea using UAVs and USVs.  
+May 18 2025: Ukraine's SBU struck a Russian radar system and an ammunition cache on the gas platforms in the Black Sea using UAVs and USVs.  
 
-May: Russian strikes on Odesa port continue. On May 23 an Iskander missile strike on the Container Terminal Odessa (CTO) killed 3 people.  
+May 2025: Russian strikes on Odesa port continue. On May 23 an Iskander missile strike on the Container Terminal Odessa (CTO) killed 3 people.  
 
-Early Jun: Fighting over the gas platforms in the NW Black Sea continues, with Ukraine using USVs to launch FPV drones to strike Russian attempts to reestablish surveillance devices.  
+Early Jun 2025: Fighting over the gas platforms in the NW Black Sea continues, with Ukraine using USVs to launch FPV drones to strike Russian attempts to reestablish surveillance devices.  
 
-Jun 3: Ukraine's SBU attack the Kerch bridge, targeting the southern main support pillar on the road bridge with an underwater explosion.   
+Jun 3 2025: Ukraine's SBU attack the Kerch bridge, targeting the southern main support pillar on the road bridge with an underwater explosion.   
 
 ![Ukraine strike on Kerch Bridge June 3 2025](/images/Ukraine-Kerch-Attack-202506.jpg)  
 *Security camera image of the June 3 attack on the Kerch Bridge*  
 
-Early Jun: Fighting continues on the gas platforms in NW Black Sea as Russia attempts to maintain surveillance equipment on them. Repeated strikes by Ukrainian USVs and drones.   
+Early Jun 2025: Fighting continues on the gas platforms in NW Black Sea as Russia attempts to maintain surveillance equipment on them. Repeated strikes by Ukrainian USVs and drones.   
 
-Mid Jun: Russian shadow fleet tankers begin running stateless. Russian Navy corvette ‘Boykiy' escorted stateless sanctioned oil tankers through European waters and the English Channel.  
+Mid Jun 2025: Russian shadow fleet tankers begin running stateless. Russian Navy corvette ‘Boykiy' escorted stateless sanctioned oil tankers through European waters and the English Channel.  
 
-Jun 27: Suezmax tanker Vilamoura (IMO: 9529293) damaged by suspected limpet mine attack off Libyan coast. Likely related to war in Ukraine.  
+Jun 27 2025: Suezmax tanker Vilamoura (IMO: 9529293) damaged by suspected limpet mine attack off Libyan coast. Likely related to war in Ukraine.  
 
-Jul 6: Overnight attack on Novorossiysk by Ukrainian aerial and surface drones (OWA-UAVs & USVs). Also ongoing reports of Ukrainian USV activity off NW Crimea.  
+Jul 6 2025: Overnight attack on Novorossiysk by Ukrainian aerial and surface drones (OWA-UAVs & USVs). Also ongoing reports of Ukrainian USV activity off NW Crimea.  
 
-Jul 6: Ukrainian Navy Day. Meanwhile there are reports that Russia will cancel its Navy Day parade in St Petersburg on July 27 due to security concerns.   
+Jul 6 2025: Ukrainian Navy Day. Meanwhile there are reports that Russia will cancel its Navy Day parade in St Petersburg on July 27 due to security concerns.   
 
-Aug 4: Russian cargo ship _Olya-4_ (IMO 9481934) sunk near Astrakhan. Vessel believed to be involved in transporting war materials from Iran to Russia.
+Aug 4 2025: Russian cargo ship _Olya-4_ (IMO 9481934) sunk near Astrakhan. Vessel believed to be involved in transporting war materials from Iran to Russia.
 
 ![Ukraine strike on Kerch Bridge June 3 2025](/images/Russia-Olya-4-sunk.jpg)  
 *wreck of Olya-4, filmed Autimun 2026*  
 
-Aug 7: Russian Navy Pr.21631 Buyan-M corvette 'Vyshny Volochek' reportedly collided with a civilian tanker in Temryuk Bay of the Sea of Azov, resulting in significant damage.   
+Aug 7 2025: Russian Navy Pr.21631 Buyan-M corvette 'Vyshny Volochek' reportedly collided with a civilian tanker in Temryuk Bay of the Sea of Azov, resulting in significant damage.   
 
-Aug 14: Ukrainian special operations forces sink Russian weapons transport *Port of Olya 4* (IMO 9481934, MMSI 273390550) at Olya Port near Astrakhan in the Volga Delta using OWA-UAVs.   
+Aug 14 2025: Ukrainian special operations forces sink Russian weapons transport *Port of Olya 4* (IMO 9481934, MMSI 273390550) at Olya Port near Astrakhan in the Volga Delta using OWA-UAVs.   
 
-Aug 28: Ukraine's HUR strike a Russian Navy Pr.21631 Buyan-M missile corvette in the Sea of Azov with two FPV-style drones (UAVs). One hit the masts, the other the door area of the bridge. Vessel likely damaged.  
+Aug 28 2025: Ukraine's HUR strike a Russian Navy Pr.21631 Buyan-M missile corvette in the Sea of Azov with two FPV-style drones (UAVs). One hit the masts, the other the door area of the bridge. Vessel likely damaged.  
 
 ![Russian Navy Pr.21631 Buyan-M missile corvette in the Sea of Azov hit by 2 UAVs](/images/Ukraine-Russia-UAV-Strike-Buyan-M_Sea-of-Azov.jpg)  
 *UAV camera view of approach on Russian Buyan-M in Sea of Azov, Aug 28 2025*  
 
-Aug 28: Russian surface drone (USV) strikes and sinks Ukrainian Pr.502EM Laguna Class Intelligence ship (AGI) *Simferopol* on Danube River.  
+Aug 28 2025: Russian surface drone (USV) strikes and sinks Ukrainian Pr.502EM Laguna Class Intelligence ship (AGI) *Simferopol* on Danube River.  
 
 ![Russian surface drone (USV) strikes and sinks Ukrainian Pr.502EM Laguna Class Intelligence ship (AGI) Simferopol](/images/Russia-USV-hits-Simferopol.jpg)  
 *USV camera view of approach on Ukrainian Intelligence ship Simferopol, Aug 28 2025*  
 
-Sep 1: Ukrainian aerial drones hit Russian Project 705BM harbor tug RB-371 in Crimea. 2 Mi-8 HIP helicopters also hit at Hvardiiske near Simferopol.  
+Sep 1 2025: Ukrainian aerial drones hit Russian Project 705BM harbor tug RB-371 in Crimea. 2 Mi-8 HIP helicopters also hit at Hvardiiske near Simferopol.  
 
-Sep 9: Ukraine’s HUR struck the Russian Navy rescue ship MPSV07 with an FPV drone near Novorossiysk. Ship hit in vicinity of additional antennas added above bridge.  
+Sep 9 2025: Ukraine’s HUR struck the Russian Navy rescue ship MPSV07 with an FPV drone near Novorossiysk. Ship hit in vicinity of additional antennas added above bridge.  
 
-Sep 12: Two oil tankers hit by Ukrainian drones at Transneft Oil Terminal, Primorsk, just outside St. Petersburg. CAI YUN, Oil Products Tanker, IMO: 9437983, and KUSTO, Crude Oil Tanker, IMO: 9308833.   
+Sep 12 2025: Two oil tankers hit by Ukrainian drones at Transneft Oil Terminal, Primorsk, just outside St. Petersburg. CAI YUN, Oil Products Tanker, IMO: 9437983, and KUSTO, Crude Oil Tanker, IMO: 9308833.   
 
 Sep: Ukrainian USVs including Magura V6 and Seawolf participate in the NATO exercise 'REPMUS25' in Portugal. Reeports indicate that the Ukrainian Navy led the OPFOR (oposing forces) for REPMUS25 and the larger Dynamic Messenger 25 exercises.   
 
-Sep 19: Ukrainian Toloka TLK-1000 XLUUV unveiled t the Brave1 Defense Tech Valley 2025 exhibition in Lviv.  
+Sep 19 2025: Ukrainian Toloka TLK-1000 XLUUV unveiled t the Brave1 Defense Tech Valley 2025 exhibition in Lviv.  
 
-Sep 22: Ukrainian fixed wing FPV drones operated by HUR, likely launched from USVs, strike two Be-12 MAIL flying boats and a Mi-8 HIP helicopter on Crimea.  
+Sep 22 2025: Ukrainian fixed wing FPV drones operated by HUR, likely launched from USVs, strike two Be-12 MAIL flying boats and a Mi-8 HIP helicopter on Crimea.  
 
-Sep 24: Ukrainian USVs, likely Seawolf type, attack oil export infrastructure in Tuapse and Novorossiysk.   
+Sep 24 2025: Ukrainian USVs, likely Seawolf type, attack oil export infrastructure in Tuapse and Novorossiysk.   
 
 Sep: Drone overflights of Denmark and Norway increase, with suspicion that the drones are being launched from Russian-linked merchant ships as part of a hybrid warfare strategy.   
 
-Oct 4: Ukrainian Special Operations forces report that they hit a Pr.21631 Buyan-M class missile corvette 'Grad' (575) on Lake Onega, northeast of St. Petersburg. The ship was reportedly damaged. Lake Onega is part of the inland waterways connecting Baltic, Arctic, Caspian and Black Sea.  
+Oct 4 2025: Ukrainian Special Operations forces report that they hit a Pr.21631 Buyan-M class missile corvette 'Grad' (575) on Lake Onega, northeast of St. Petersburg. The ship was reportedly damaged. Lake Onega is part of the inland waterways connecting Baltic, Arctic, Caspian and Black Sea.  
 
-Oct 7: Ukrainian Navy reveales RK-360L Neptune-D long range missile.  
+Oct 7 2025: Ukrainian Navy reveales RK-360L Neptune-D long range missile.  
 
-Oct: Ukrainian EOD divers neutralise a Russian KAB-500 glide-bomb bottom mine.  
+Oct 2025: Ukrainian EOD divers neutralise a Russian KAB-500 glide-bomb bottom mine.  
 
-Oct 24: Video released by Ukraine shows a Russian Project 02510 ('BK-16;) assault boat being hit by a drone, likely in Crimea.   
+Oct 24 2025: Video released by Ukraine shows a Russian Project 02510 ('BK-16;) assault boat being hit by a drone, likely in Crimea.   
 
 ## Tanker Wars
 
-Early Nov: Ukraine increases strikes on oil export infrastructure in Tuapse and Novorossiysk.  
+Early Nov 2025: Ukraine increases strikes on oil export infrastructure in Tuapse and Novorossiysk.  
 
-Nov 17: Russian drone strikes a Turkish LPG tanker, Orinda (IMO 9240122) in Izmail, Ukraine.   
+Nov 17 2025: Russian drone strikes a Turkish LPG tanker, Orinda (IMO 9240122) in Izmail, Ukraine.   
 
 ![Russian shadow fleet tanker Kairos](/images/Russia-Shadow-Fleet-Kairos-Attack.jpg)  
 
@@ -582,34 +582,34 @@ Nov 17: Russian drone strikes a Turkish LPG tanker, Orinda (IMO 9240122) in Izma
 
 *The stricken shadow fleet tanker Mersin, off Western Africa.*  
 
-Nov 28: Two Russian shadow fleet tankers, Kairos (IMO 9819882) and Virat (IMO 9832559) struck by Ukrainian SBU 'Sea Baby' USVs in southern Black Sea. The vessels wee unloaded and heading towards Novorsyssk. Both vessels seriously damaged, particularly Kairos. Kairos later washes up on Bulgarian shore.  
+Nov 28 2025: Two Russian shadow fleet tankers, Kairos (IMO 9819882) and Virat (IMO 9832559) struck by Ukrainian SBU 'Sea Baby' USVs in southern Black Sea. The vessels wee unloaded and heading towards Novorsyssk. Both vessels seriously damaged, particularly Kairos. Kairos later washes up on Bulgarian shore.  
 
-Nov 28: Russian shadow fleet tanker *Mersin* (IMO 9428683) struck off Senegal in Western Africa after delivering oil from Black Sea. Cause likely multiple limpet mines attached to both sides of hull. Turkish ship operator subsequently withdrew from Russian market.  
+Nov 28 2025: Russian shadow fleet tanker *Mersin* (IMO 9428683) struck off Senegal in Western Africa after delivering oil from Black Sea. Cause likely multiple limpet mines attached to both sides of hull. Turkish ship operator subsequently withdrew from Russian market.  
 
-Dec 2: Russian tanker *Midvolga-2* (IMO 9735139) damaged by a OWA-UAV in the Black Sea off the Turkish coast. Ukraine denied reports that it was a Ukrainian drone.  
+Dec 2 2025: Russian tanker *Midvolga-2* (IMO 9735139) damaged by a OWA-UAV in the Black Sea off the Turkish coast. Ukraine denied reports that it was a Ukrainian drone.  
 
-Dec 10: Ukraine arrests an unnamed merchant vessel in Odesa. According to reports, the vessel had transported nearly 7,000 tons of grain from Crimea to North Africa in January 2021.  
+Dec 10 2025: Ukraine arrests an unnamed merchant vessel in Odesa. According to reports, the vessel had transported nearly 7,000 tons of grain from Crimea to North Africa in January 2021.  
 
-Dec 11: Ukrainian 'Sea Baby' USVs operated by the SBU strike the Russian shadow fleet tanker *Dashan* (IMO: 9299666) in the Black Sea. The ship was sailing towards Novorossiysk. At least four USVs impacted the stern, disabling the ship.   
+Dec 11 2025: Ukrainian 'Sea Baby' USVs operated by the SBU strike the Russian shadow fleet tanker *Dashan* (IMO: 9299666) in the Black Sea. The ship was sailing towards Novorossiysk. At least four USVs impacted the stern, disabling the ship.   
 
 ![Russian shadow fleet tanker Dashan](/images/Ukraine-tanker-dashan-SBU-sea-baby-USV.jpg)  
 *The attack on the Dashan, conducted by USVs from the SBU.*  
 
-Dec 12: Ukrainian drones hit two Russian oil rigs, *Filanovsky* and *Korchagin*, in the Caspian Sea.  
+Dec 12 2025: Ukrainian drones hit two Russian oil rigs, *Filanovsky* and *Korchagin*, in the Caspian Sea.  
 
-Dec 12: Reports that Ukraine had struck two Russian flagged ships in the Caspian Sea, the *Kompozitor Rakhmaninov* and the *Askar-Saridzha*. The vessels were involved in weapons shipments from Iran.  
+Dec 12 2025: Reports that Ukraine had struck two Russian flagged ships in the Caspian Sea, the *Kompozitor Rakhmaninov* and the *Askar-Saridzha*. The vessels were involved in weapons shipments from Iran.  
 
-Dec 12: Turkish car ferry *Cenk T* (IMO: 7528635) catches fire after being hit by a Russian missile, possibly an Iskander. A Geran-II (Shahed-136) OWA-UAV was filmed shortly before impact but does not appear to be what hit the vessel.  
+Dec 12 2025: Turkish car ferry *Cenk T* (IMO: 7528635) catches fire after being hit by a Russian missile, possibly an Iskander. A Geran-II (Shahed-136) OWA-UAV was filmed shortly before impact but does not appear to be what hit the vessel.  
 
-Dec 13: Drone strike on Turkish linked ship *Viva* (IMO 9156539) in Black Sea. Footage of the aftermath shows the distinctive four-cylinder engine used in the Russian Geran-II OWA-UAV.  
+Dec 13 2025: Drone strike on Turkish linked ship *Viva* (IMO 9156539) in Black Sea. Footage of the aftermath shows the distinctive four-cylinder engine used in the Russian Geran-II OWA-UAV.  
 
-Dec 15: Ukraine's SBU strike Russian Navy KILO class submarine in Novorossiysk, likely with an underwater drone.  
+Dec 15 2025: Ukraine's SBU strike Russian Navy KILO class submarine in Novorossiysk, likely with an underwater drone.  
 
-Dec 19: Ukraine’s SBU strike the Russian shadow fleet tanker *Qendil* (IMO 9310525) in Mediterranean Sea using aerial drones (UAVs).  
+Dec 19 2025: Ukraine’s SBU strike the Russian shadow fleet tanker *Qendil* (IMO 9310525) in Mediterranean Sea using aerial drones (UAVs).  
 
-Dec 19: Ukraine strikes Russian gas platforms in Caspian Sea with UAVs.   
+Dec 19 2025: Ukraine strikes Russian gas platforms in Caspian Sea with UAVs.   
 
-Dec 19: Russian FSB border guard Pr.22460 Rubin-class patrol boat *Rasul Gamzatov* (511) hit by Ukrainian UAVs in Caspian Sea.  
+Dec 19 2025: Russian FSB border guard Pr.22460 Rubin-class patrol boat *Rasul Gamzatov* (511) hit by Ukrainian UAVs in Caspian Sea.  
 
 Jan 8 2026: Palau-flagged tanker *Elbus* (IMO: 9290385) heading to Novorossiysk hit by aerial drone off Turkish coast in Black Sea. 
 
@@ -877,6 +877,8 @@ Oct 28 2026: Russian USVs strike containership _Contship-Jet_ (IMO 9348625) in B
 Nov 11 2026: Ukrainian deep strike dromers (OWA-UAVs) raid Ust-Luga port in Baltic.
 
 Nov 11 2026: Russian Navy Buyan-M Class missile corvette _Naro-Fominsk_ was hit by multiple Ukrainian OWA-UAVs near Gogland Island in the Gulf of Finland, Baltic.
+
+Nov 11 2026: Russian government linked cargo ship _Baltic Leader_ (IMO 9220639) sunk off Egypt in Mediterranean. Ship reportedly hit by aerial and surface drones.
 
 Nov 16 - 17 2026: Ukrainian OAW-UAVs and missiles struck the Kerch Bridge. The road bridge collapsed on 17th, rail bridge damaged. The Kerch Canal under the bridge was blocked.
 
