@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Vietnam's XKLN Uncrewed Surface Vessel"
-date: "2026-11-01 00:00:00"
+date: "2026-12-07 00:00:00"
 excerpt: |- 
   <br clear="right"/><a href="/Vietnam-XKLN-USV.html"><img align="left" loading="lazy" src="/images/Vietnam-USV-XKLN-317.jpg"/></a> ![Flag Vietnam](/images/flag_vietnam.jpg) The Vietnam International Defence Exhibition 2026, held on 10th December, showed some interesting development.<br/><br/>Among these was the XKLN uncrewed surface vessel (USV)...<br/>[Read More &gt;....](/Vietnam-XKLN-USV.html "READ MORE")<br clear="left"/>
 ---
