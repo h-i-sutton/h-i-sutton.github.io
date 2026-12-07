@@ -19,7 +19,7 @@ It has a much neater outer shell than the basic Geran-5, which was reported in [
 ![Russia's Geran-5 Low-Cost cruise missile drone](/images/Russia-OWA-UAV-Geran-55-launch.jpg) 
 _Older Geran-5_
 
-The original Geran-5 is essentially a tubular fuselage with low-mounted wings and the turbine mounted externally above a bomber-style endplate tail. The new Geran-5K has an angled fuselage to reduce its radar cross-section with high-mounted wings and the turbine buried in the fuselage. Its tail surfaces are a simple ‘V’ type which appears to be mounted lower than 45 degrees from horizontal. 
+The original Geran-5 is essentially a tubular fuselage with low-mounted wings and the turbine mounted externally above a bomber-style endplate tail. The new Geran-5K has an angled fuselage to reduce its radar cross-section with high-mounted wings and the turbine buried in the fuselage. Its tail surfaces are a simple ‘X’ type which appears to be mounted lower than 45 degrees from horizontal. 
 
 ![Russia's Geran-5K Low-Cost cruise missile drone](/images/Russia-OWA-UAV-Geran-5k-crash1.jpg) 
 _The high wings and side mounted intake is clearly visible in this view of a crashed example from October 2026_
