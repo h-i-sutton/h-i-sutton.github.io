@@ -186,9 +186,9 @@ The improved Sea Baby developed for the SBU was revealed in early March 2024. A 
 ![Improved Sea Baby drone 'Avdiivka'](/images/Ukraine-USV-SBU-Sea-Baby-II.jpg)  
 *The large white antenna at the stern is Kymeta while the smaller rectangular one is StarLink. Ahead of that is the electro-optical/infrared sensor.*  
 
-## Sea Wolf
+## Sargans-3000 / Seawulf (aka another 'Sea Baby' in SBU Service)
 
-Slightly larger than the Sea Baby, the Sea Wolf is offered with a wide range of weapon configurations. Although unconfirmed that it was this type, but it appears that on May 3 2025 an SBU operated Sea Wolf USV shot down a Russian Su-30 FLANKER west of Crimea using an AA-11 ARCHER missile.  
+Similar to the Sea Baby, the Seawulf is offered with a wide range of weapon configurations. In Ukrainian Navy (ZSU VMS) service it is known as the Sargans-3000. Although unconfirmed that it was this type at the time, it appears that on 3rd May 2025, an SBU operated Seawulf USV shot down a Russian Su-30 FLANKER west of Crimea using an AA-11 ARCHER missile. This is likely the same Sea Dragon air defence system, capable of launching both AA-11 and Aim-9M Sidewinder missiles also used on the Magura W6 & V7. In SBU service it is referred to under the now generic name 'Sea Baby'. 
 
 ![Sea Wolf USV Ukraine](/images/Ukraine-USV-SeaWolf.jpg)  
 
