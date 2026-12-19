@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Vietnam's Underwater Killer Drone: YK-15C"
-date: "2026-12-07 00:00:00"
+date: "2026-12-18 00:00:00"
 excerpt: |- 
   <br clear="right"/><a href="/Vietnam-YK-15C-OWA-UUV.html"><img align="left" loading="lazy" src="/images/Vietnam-UUV-YK-15C-317.jpg"/></a> ![Flag Vietnam](/images/flag_vietnam.jpg) Vietnam seems intent on making their navy into the Ukraine of the East, adopting the drone-centric asymmetrical force concepts, to deter and if needed punish, a larger conventional navy aggressor.<br/><br/>Vietnam showcased a locally developed YK-15C OWA-UUV...<br/>[Read More &gt;....](/Vietnam-YK-15C-OWA-UUV.html "READ MORE")<br clear="left"/>
 ---
