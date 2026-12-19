@@ -629,7 +629,7 @@ Feb 21 2026: One, possibly two, Russian Pr.22460 Rubin class FSB patrol ship hit
 
 ## Ukrainian Initiative
 
-Mar 3 2026: Sanctioned Russian LNG tanker *Arctic Metagaz* (IMO: 9243148) sunk by USVs east of Malta in Mediterranean. 
+Mar 3 2026: Sanctioned Russian LNG tanker *Arctic Metagaz* (IMO: 9243148) destroyed by USVs east of Malta in Mediterranean. 
 
 Mar 3 2026: Large-scale Ukrainian drone srike on Novorossiysk damaged four Russian naval vessels: The Pr.11356M GRIGORVICH Class frigate *Admiral Essen*, Pr.66ME NATYA Class Seagoing Minesweeper *Valentin Pikul*, and the Pr.1124M GRISHA-III class ASW corvettes *Yeysk* and *Kasimov*.
 
