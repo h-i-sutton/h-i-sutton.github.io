@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Timeline of Ukraine Invasion: War In The Black Sea"
-date: "2026-11-26 01:00:00"
+date: "2026-12-20 01:00:00"
 excerpt: |-
   **Regularly UPDATED**<br/><br clear="right"><a href="/Timeline-2022-Ukraine-Invasion-At-Sea.html"><img align="left" loading="lazy" src="/images/Russia-Ukraine-Black-Sea-317.jpg"/></a> ![Flag Russia](/images/flag_russia.jpg) ![Flag Ukraine](/images/flag_ukraine.jpg) Reflecting on the Russo-Ukraine War, I am putting together a timeline of the most relevant events in the Black Sea. This should provide a useful overview...<br/>[Read More &gt;....](/Timeline-2022-Ukraine-Invasion-At-Sea.html "READ MORE")<br clear="left"/><br/>
 ---
@@ -19,218 +19,218 @@ If I have missed anything significant please let me know. The usual caveats appl
 
 Jan-Feb 2022: Russia builds up a force in the Mediterranean. Under Russian doctrine this is to counter the NATO presence there and deter intervention.   
 
-Jan: Russia transports several Raptor assault boats from Baltic fleet to Black Sea via road. Candid video shared Jan 30.  
+Jan 2022: Russia transports several Raptor assault boats from Baltic fleet to Black Sea via road. Candid video shared Jan 30.  
 
-Feb 8-9: Six Russian warships enter the Black Sea as part of build up, transiting the Bosporus. Mainly landing ships and an Improved KILO class submarine.  
+Feb 8-9 2022: Six Russian warships enter the Black Sea as part of build up, transiting the Bosporus. Mainly landing ships and an Improved KILO class submarine.  
 
 ![6 Russian warships enter the Black Sea as part of build up](/images/Russia-Ukraine-Ropucha-Bosporus-Feb-2022.jpg)  
 
 *A Russian Navy landing ship RFS Kaliningrad (102) seen passing through the Dardanelles on February 8th. One of 6 vessels which transited to Black Sea. Photograph copyright Yörük Işık, via [Naval News](https://www.navalnews.com/naval-news/2022/02/6-russian-warships-and-submarine-now-entering-black-sea-towards-ukraine/).*  
 
-Feb 15: Russia deploys Tu-22M3 BACKFIRE-C bombers and MiG-31K FOXHOUND fighter jets to Khmeimim in Syria. These are to threaten NATO warships in the Mediterranean. Russia reports that the Kinzhal hypersonic missile carried by the Mig-31K can attack aircraft carriers. The Tu-22M3s are observed with legacy AS-4 KITCHEN missiles.   
+Feb 15 2022: Russia deploys Tu-22M3 BACKFIRE-C bombers and MiG-31K FOXHOUND fighter jets to Khmeimim in Syria. These are to threaten NATO warships in the Mediterranean. Russia reports that the Kinzhal hypersonic missile carried by the Mig-31K can attack aircraft carriers. The Tu-22M3s are observed with legacy AS-4 KITCHEN missiles.   
 
-Feb: Russian Navy moves trained dolphin pens deployed to Sevastopol harbour entrance.  
+Feb 2022: Russian Navy moves trained dolphin pens deployed to Sevastopol harbour entrance.  
 
 ## Early Invasion - The 3 Day War
 
-Feb 24: Invasion begins.  
+Feb 24 2022: Invasion begins.  
 
-Feb 24. Russian Navy captures strategic island of Snake Island. The SLAVA Class cruiser Moskva plays a prominent role. Reputedly, the Ukrainian garrison replies to suggestions to surrender with “Russian Warship, go ?!?% yourself”.   
+Feb 24 2022: Russian Navy captures strategic island of Snake Island. The SLAVA Class cruiser Moskva plays a prominent role. Reputedly, the Ukrainian garrison replies to suggestions to surrender with “Russian Warship, go ?!?% yourself”.   
 
-Feb 24: Russia declares a prohibition on navigation in the North-Western part of the Black Sea. Defined area down to the parallel 45-21 N, and from 0400 hours on 24 February 2022. Several third-country merchant ships were subsequently attacked, attributed to Russia. This blockade is total.   
+Feb 24 2022: Russia declares a prohibition on navigation in the North-Western part of the Black Sea. Defined area down to the parallel 45-21 N, and from 0400 hours on 24 February 2022. Several third-country merchant ships were subsequently attacked, attributed to Russia. This blockade is total.   
 
-Late Feb: Anti-invasion naval mines laid off northern Black Sea coast, likely by Ukraine. Possibly some by Russia.   
+Late Feb 2022: Anti-invasion naval mines laid off northern Black Sea coast, likely by Ukraine. Possibly some by Russia.   
 
-Feb 28: Bosporus closed to naval traffic. This prevents Russia transferring any of the remaining warships in the Mediterranean to the Black Sea. Russia had plans to send one, possibly two, more SLAVA class cruisers to Black Sea.  
+Feb 28 2022: Bosporus closed to naval traffic. This prevents Russia transferring any of the remaining warships in the Mediterranean to the Black Sea. Russia had plans to send one, possibly two, more SLAVA class cruisers to Black Sea.  
 
-Before March 3: Majority of Ukrainian Navy warships, captured, sunk or scuttled at onset of invasion. Notably, the scuttled vessels include the frigate Hetman Sahaidachny. Ukraine, whose fleet was massively out-gunned, is left with only a few smaller vessels.   
+Before March 3 2022: Majority of Ukrainian Navy warships, captured, sunk or scuttled at onset of invasion. Notably, the scuttled vessels include the frigate Hetman Sahaidachny. Ukraine, whose fleet was massively out-gunned, is left with only a few smaller vessels.   
 
-Feb-Mar: Russian Navy warships bombard Ukrainian coastline off Odesa.   
+Feb-Mar 2022: Russian Navy warships bombard Ukrainian coastline off Odesa.   
 
-Feb-Mar: Russia performs multiple amphibious demonstrations where landing ships, supported by minesweepers and other warships, threaten amphibious landings near Odesa. The landings were considered a serious threat but ultimately never come.   
+Feb-Mar 2022: Russia performs multiple amphibious demonstrations where landing ships, supported by minesweepers and other warships, threaten amphibious landings near Odesa. The landings were considered a serious threat but ultimately never come.   
 
-Mar 1: Belarusian president Alexander Lukashenko revealed plans for an amphibious landing near Odesa in a televised security council meeting. The landings did not materialize.  
+Mar 1 2022: Belarusian president Alexander Lukashenko revealed plans for an amphibious landing near Odesa in a televised security council meeting. The landings did not materialize.  
 
-Mar 3: Ukrainian Navy Island-class patrol boat Sloviansk (P190) sunk by Russian aircraft in northwest Black Sea, reportedly with an AS-17 KRYPTON (Kh-31) missile.  
+Mar 3 2022: Ukrainian Navy Island-class patrol boat Sloviansk (P190) sunk by Russian aircraft in northwest Black Sea, reportedly with an AS-17 KRYPTON (Kh-31) missile.  
 
-Mar 7: Reports that Ukraine hit and sunk a Russian patrol ship, Vasily Bykov, with rocket fire off Odesa. These reports subsequently shown to be incorrect, the first of several ‘*wishful sinkings*’.   
+Mar 7 2022: Reports that Ukraine hit and sunk a Russian patrol ship, Vasily Bykov, with rocket fire off Odesa. These reports subsequently shown to be incorrect, the first of several ‘*wishful sinkings*’.   
 
-Mid-Mar: Russia starts removing the hull numbers from its warships in the Black Sea to frustrate attempts to gather intelligence on movements. This can be viewed as a sensible precaution taken late.   
+Mid-Mar 2022: Russia starts removing the hull numbers from its warships in the Black Sea to frustrate attempts to gather intelligence on movements. This can be viewed as a sensible precaution taken late.   
 
-March: Subsequent reports that the Russian frigate Admiral Essen was hit by a Neptune missile off Odesa. There were several 'wishful sinkings' at the time, however indications are that this occured. Missile did not hit cleanly, limited damage.  
+March 2022: Subsequent reports that the Russian frigate Admiral Essen was hit by a Neptune missile off Odesa. There were several 'wishful sinkings' at the time, however indications are that this occured. Missile did not hit cleanly, limited damage.  
 
-Mar 22: Russian Raptor class assault boat hit by Ukrainian anti-tank missile near Mariupol.   
+Mar 22 2022: Russian Raptor class assault boat hit by Ukrainian anti-tank missile near Mariupol.   
 
-Mar 24: Russian Navy Alligator class landing ship Saratov hit while unloading at Berdyansk on Sea of Azov. Possibly hit by a Ukrainian ballistic missile. The ship explodes, damaging two Ropucha class landing ships which manage to escape. The ship sinks at the quay. Russia stops using the port for reinforcements.   
+Mar 24 2022: Russian Navy Alligator class landing ship Saratov hit while unloading at Berdyansk on Sea of Azov. Possibly hit by a Ukrainian ballistic missile. The ship explodes, damaging two Ropucha class landing ships which manage to escape. The ship sinks at the quay. Russia stops using the port for reinforcements.   
 
 [![](/images/Russia-Ukraine-Saratov-Explodes-940.jpg)](/images/Russia-Ukraine-Saratov-Explodes.jpg)  
 
 *CLICK to Enlarge. Russian Navy Alligator class landing ship Saratov on fire at Berdyansk*  
 
-Apr 7: Reported in Naval News that [SLAVA class cruiser Moskva is operating predictably](https://www.navalnews.com/naval-news/2022/04/russias-most-powerful-warship-in-the-black-sea-is-operating-in-a-pattern/). Precursor of things to come.  
+Apr 7 2022: Reported in Naval News that [SLAVA class cruiser Moskva is operating predictably](https://www.navalnews.com/naval-news/2022/04/russias-most-powerful-warship-in-the-black-sea-is-operating-in-a-pattern/). Precursor of things to come.  
 
-Apr 13. The SLAVA class cruiser Moskva, the flagship of the Black Sea Fleet and most powerful warship in the area, is hit by two Ukrainian Neptune anti-ship missiles. It sinks the next day.   
+Apr 13 2022: The SLAVA class cruiser Moskva, the flagship of the Black Sea Fleet and most powerful warship in the area, is hit by two Ukrainian Neptune anti-ship missiles. It sinks the next day.   
 [![](/images/Russia-Navy-Moskva-Damage-940.jpg)](/images/Russia-Navy-Moskva-Damage.jpg)  
 
 *CLICK to Enlarge.*  
 
 ## Post Moskva Sinking
 
-Apr 21: “Sapphire” Ukrainian search and rescue vessel was returned to Ukraine following its capture on Feb 26, as part of the first prisoner of war exchange.  
+Apr 21 2022: “Sapphire” Ukrainian search and rescue vessel was returned to Ukraine following its capture on Feb 26, as part of the first prisoner of war exchange.  
 
-May: Ukrainian engineers begin development of weaponized USVs (uncrewed surface vessels). The first type, the Magura V1, is tested over the summer.  
+May 2022: Ukrainian engineers begin development of weaponized USVs (uncrewed surface vessels). The first type, the Magura V1, is tested over the summer.  
 
-May: Fighting intensifies around Snake Island. Ukrainian TB2 drones play a major role, hitting two Raptor assault boats and sinking a landing craft at the jetty. Russian attempts to reinforce and supply it begin to appear more precarious. On at least one occassion Ukraine deploys a BM-27 Uragan MLRS on a barge to bombard the island.  
+May 2022: Fighting intensifies around Snake Island. Ukrainian TB2 drones play a major role, hitting two Raptor assault boats and sinking a landing craft at the jetty. Russian attempts to reinforce and supply it begin to appear more precarious. On at least one occassion Ukraine deploys a BM-27 Uragan MLRS on a barge to bombard the island.  
 
-May 6: incorrect reports that Admiral Makarov was hit by missiles off Odesa. Subsequently not supported by evidence.   
+May 6 2022: incorrect reports that Admiral Makarov was hit by missiles off Odesa. Subsequently not supported by evidence.   
 
-May: Russia takes at least one captured Ukrainian Navy Gyurza-M gunboat into operational service. It was one of several captured vessels transferred from Sea of Azov to Novorossiysk that month.  
+May 2022: Russia takes at least one captured Ukrainian Navy Gyurza-M gunboat into operational service. It was one of several captured vessels transferred from Sea of Azov to Novorossiysk that month.  
 
-Late May: Harpoon and Brimstone missiles supplied to Ukraine. These threaten Russian Navy warships.   
+Late May 2022: Harpoon and Brimstone missiles supplied to Ukraine. These threaten Russian Navy warships.   
 
-Late May: Smaller Russian warships, including gunboats, involved in capture of Mariupol.   
+Late May 2022: Smaller Russian warships, including gunboats, involved in capture of Mariupol.   
 
-Jun 10: Ukrainian Navy landing ship Yuri Olefirenko attacked by Russian rockets near Ochakiv. The ship, the largest remaining in the Ukrainian Navy, survives.  
+Jun 10 2022: Ukrainian Navy landing ship Yuri Olefirenko attacked by Russian rockets near Ochakiv. The ship, the largest remaining in the Ukrainian Navy, survives.  
 
-Jun 17: Russian ship Vasiliy Bekh, carrying a SA-15 GAUNTLET (Tor) air-defense missile system, is sunk by Harpoon or Neptune missiles.   
+Jun 17 2022: Russian ship Vasiliy Bekh, carrying a SA-15 GAUNTLET (Tor) air-defense missile system, is sunk by Harpoon or Neptune missiles.   
 
-Jun 20: Ukraine attacks Russian controlled gas platforms in mid-Black Sea with Harpoon or Neptune missiles. One platform still burning as-of Feb 2023.  
+Jun 20 2022: Ukraine attacks Russian controlled gas platforms in mid-Black Sea with Harpoon or Neptune missiles. One platform still burning as-of Feb 2023.  
 
-Jun 29: Two target barges, normally resident in the Russian naval base at Novorossiysk, were towed to Kerch. They are positioned as decoys to protect the bridge from attack.   
+Jun 29 2022: Two target barges, normally resident in the Russian naval base at Novorossiysk, were towed to Kerch. They are positioned as decoys to protect the bridge from attack.   
 
-Jun 30: Russia abandons Snake Island.   
+Jun 30 2022: Russia abandons Snake Island.   
 
-Jul: Threatened by Harpoon and Neptune, Russian ships largely withdraw from western side of northern Black Sea. This is a significant change in the balance.  
+Jul 2022: Threatened by Harpoon and Neptune, Russian ships largely withdraw from western side of northern Black Sea. This is a significant change in the balance.  
 
-Jul 7: Ukrainian forces briefly land on Snake Island. Special Forces from 73rd Naval Special Purpose Center used underwater vehicles in this mission.  
+Jul 7 2022: Ukrainian forces briefly land on Snake Island. Special Forces from 73rd Naval Special Purpose Center used underwater vehicles in this mission.  
 
-Jul 27: Black Sea Grain Initiative (BSGI) agreed, effectively breaking the blockage of Odesa.   
+Jul 27 2022: Black Sea Grain Initiative (BSGI) agreed, effectively breaking the blockage of Odesa.   
 
 ## Ukraine Takes The Fight To Crimea
 
-Jul 31: Ukrainian uncrewed air vehicle (UAV) attacks Russian Navy headquarters in Sevastopol. Russia cancels planned Navy Day events in the port.   
+Jul 31 2022: Ukrainian uncrewed air vehicle (UAV) attacks Russian Navy headquarters in Sevastopol. Russia cancels planned Navy Day events in the port.   
 
-Aug 17: Commander of Russia's Black Sea Fleet (BSF), Admiral Igor Osipov, is removed from his post. His deputy, Viktor Sokolov, takes command.  
+Aug 17 2022: Commander of Russia's Black Sea Fleet (BSF), Admiral Igor Osipov, is removed from his post. His deputy, Viktor Sokolov, takes command.  
 
-Aug 20: Follow-up Ukrainian uncrewed air vehicle (UAV) attack Russian Navy headquarters in Sevastopol.   
+Aug 20 2022: Follow-up Ukrainian uncrewed air vehicle (UAV) attack Russian Navy headquarters in Sevastopol.   
 
-Aug 24: SLAVA Class cruiser Marshall Ustinov leaves Mediterranean, to return to Northern Fleet home. This leaves the Russian Navy weaker in the Mediterranean.  
+Aug 24 2022: SLAVA Class cruiser Marshall Ustinov leaves Mediterranean, to return to Northern Fleet home. This leaves the Russian Navy weaker in the Mediterranean.  
 
-Early Sep: Russian nuclear powered submarine, likely Severodvinsk, reported in Mediterranean. Seen as part of the outer defense for the Black Sea operations.   
+Early Sep 2022: Russian nuclear powered submarine, likely Severodvinsk, reported in Mediterranean. Seen as part of the outer defense for the Black Sea operations.   
+Sep 8 2022: Romanian Navy Musca-class minesweeper, *Lieutenant Dimitrie Nicolescu (29)*, damaged by a floating mine off Romanian coast. Romanian forces have neutralized several floating mines believed to have broken free from their moorings further north. Attribution unclear.  
 
-Sep 8: Romanian Navy Musca-class minesweeper, *Lieutenant Dimitrie Nicolescu (29)*, damaged by a floating mine off Romanian coast. Romanian forces have neutralized several floating mines believed to have broken free from their moorings further north. Attribution unclear.  
+Sep 21 2022: Ukrainian 'Magura' explosive Uncrewed surface vessel (USV) washes up on beach outside Sevastopol. These are popularly called 'maritime drones'. Russian forces destroy it but otherwise do not appear to react to new threat.  
 
-Sep 21. Ukrainian 'Magura' explosive Uncrewed surface vessel (USV) washes up on beach outside Sevastopol. These are popularly called 'maritime drones'. Russian forces destroy it but otherwise do not appear to react to new threat.  
+Sep 26 2022: Nord Stream 1 & 2 pipelines sabotaged in Baltic. Attribution subject to debate.  
 
-Sep 26: Nord Stream 1 & 2 pipelines sabotaged in Baltic. Attribution subject to debate.  
+Oct 8 2022: Ukraine attacks Kerch Bridge, likely with truck bomb. Both roadway and railway connections broken. Repairs take months and in meantime Russian Navy landing ships increasingly used as transports.   
 
-October 29. Major combined Ukrainian maritime drone (USV) and UAV attack on Sevastopol. Several USVs penetrate the harbour and two warships, the minesweeper Ivan Golubets and frigate Admiral Makarov, are hit by 'Magura' USVs. Neither ship is sunk. However Russia withdraws fleet into bases and starts initiating increased defenses.   
+Oct 26 2022: Reports that Russia is attempting to reactivate legacy naval base at Balaklava, south of Sevastopol.  
+
+October 29 2022: Major combined Ukrainian maritime drone (USV) and UAV attack on Sevastopol. Several USVs penetrate the harbour and two warships, the minesweeper Ivan Golubets and frigate Admiral Makarov, are hit by 'Magura' USVs. Neither ship is sunk. However Russia withdraws fleet into bases and starts initiating increased defenses.   
 
 ![Major Ukrainian USV and UAV attack on Sevastopol](/images/Russia-Ukraine-Maritime-Drones-attack.jpg)  
 *Artist's impression of maritime drones attacking Sevastopol. H I Sutton.*  
 
-Oct 8: Ukraine attacks Kerch Bridge, likely with truck bomb. Both roadway and railway connections broken. Repairs take months and in meantime Russian Navy landing ships increasingly used as transports.   
-Oct: U.S. Supplied Combat Boats start to be delivered to Ukraine.   
+Oct 2022: U.S. Supplied Combat Boats start to be delivered to Ukraine.   
 
-Oct: Last remaining SLAVA Class cruiser Varyag and escorts left the Mediterranean via the Suez Canal. The ships arrived in Vladivostok in November.
+Oct 2022: Last remaining SLAVA Class cruiser Varyag and escorts left the Mediterranean via the Suez Canal. The ships arrived in Vladivostok in November. 
 
-Oct 26: Reports that Russia is attempting to reactivate legacy naval base at Balaklava, south of Sevastopol.   
-
-Nov 18: Ukrainian USV attacks Novorossiysk. No significant damage but attack demonstrates range of vessels.   
+Nov 18 2022: Ukrainian USV attacks Novorossiysk. No significant damage but attack demonstrates range of vessels.   
 
 ## 2023
 
 Jan 2023: Small Russian naval base at Feodosiya becomes more important with Kalibr armed Buyan-M corvettes using it.   
 
-Jan 11: Russian warships and submarines based at Novorossiysk temporarily evacuated in face of perceived Ukrainian threat. Vessels return.   
+Jan 11 2023: Russian warships and submarines based at Novorossiysk temporarily evacuated in face of perceived Ukrainian threat. Vessels return.   
 
-Jan: Russia sows naval mines in Dnieper River near Kherson, seemingly to defend against Ukrainian river crossings.   
+Jan 2023: Russia sows naval mines in Dnieper River near Kherson, seemingly to defend against Ukrainian river crossings.   
 
-Early Feb: Space X, and its founder Elon Musk, say that they will stop Ukraine using their StarLink satellite communications system for long range drones. This may have prevented Ukraine using its explosive USVs near Crimea until an alternative can be found. Russian Navy increases activity of Crimea.   
+Early Feb 2023: Space X, and its founder Elon Musk, say that they will stop Ukraine using their StarLink satellite communications system for long range drones. This may have prevented Ukraine using its explosive USVs near Crimea until an alternative can be found. Russian Navy increases activity of Crimea.   
 
-Feb 10: Russia deploys its own explosive USVs, with one targeting the bridge at Zatoka, south of Odesa.   
+Feb 10 2023: Russia deploys its own explosive USVs, with one targeting the bridge at Zatoka, south of Odesa.   
 
 ![Russian maritime drone attacks bridge at Zatoka](/images/Russia-maritime-drone-attacks-Zatoka.jpg)  
 
-Feb 28: Ukrainian UAV attack on oil facilities at port of Tuapse, north of Sochi. This is notable for its distance from Ukrainian controlled territory and strategic relevance. Russia deploys air defenses there, observed Mar 6.   
+Feb 28 2023: Ukrainian UAV attack on oil facilities at port of Tuapse, north of Sochi. This is notable for its distance from Ukrainian controlled territory and strategic relevance. Russia deploys air defenses there, observed Mar 6.   
 
-Mar 4: Russian war supplies continue to be shipped via Bosporus from Tartus to Novorossiysk. MV Sparta IV enters Black Sea.   
+Mar 4 2023: Russian war supplies continue to be shipped via Bosporus from Tartus to Novorossiysk. MV Sparta IV enters Black Sea.   
 
-Mar 22: Ukrainian maritime drones (USVs) and aerial drones (UAVs) attack Sevastopol. Local reports suggest 3 USVs were destroyed. Video evidence suggests that at least one penetrated deep inside the protected harbor.   
+Mar 22 2023: Ukrainian maritime drones (USVs) and aerial drones (UAVs) attack Sevastopol. Local reports suggest 3 USVs were destroyed. Video evidence suggests that at least one penetrated deep inside the protected harbor.   
 
-Mar 22: Ukrainian forces reveal new model of maritime drone (USV)  
+Mar 22 2023: Ukrainian forces reveal new model of maritime drone (USV)  
 
-Mid-April: Russian forces remove privately owned boats in the occupied town of Heniches'k, Kherson Oblast, on the Sea of Azov. Unclear why.   
+Mid-April 2023: Russian forces remove privately owned boats in the occupied town of Heniches'k, Kherson Oblast, on the Sea of Azov. Unclear why.   
 
-Apr 26: Ukraine reveals 'Toloka' family of uncrewed underwater vehicles. Production status unclear.   
+Apr 26 2023: Ukraine reveals 'Toloka' family of uncrewed underwater vehicles. Production status unclear.   
 
-May 24: Russian intelligence ship Ivan Khurs attacked by three Ukrainian maritime drones, in vicinity 41.883333°, 30.603611°. One almost makes contact but attack unsuccessful. Ship returns to Sevastopol.   
+May 24 2023: Russian intelligence ship Ivan Khurs attacked by three Ukrainian maritime drones, in vicinity 41.883333°, 30.603611°. One almost makes contact but attack unsuccessful. Ship returns to Sevastopol.   
 
 ![Ukrainian maritime drone attack on Ivan Khurs](/images/Ukraine-attack-Ivan-Khurs.jpg)  
 
-Early Jun: Russia increases dolphin pens in Sevastopol Harbor.  
+Early Jun 2023: Russia increases dolphin pens in Sevastopol Harbor.  
 
-Jun 11: Reports from Russian sources claiming that the Black Sea Fleet Vishnya class Intelligence Ship Priazovye, was attacked by several (possibly 6) maritime drones (USVs) in Southeast Black Sea. Later located to vicinity 43.064437°, 36.813334°. All USVs reported destroyed. Interestingly, they report that she was on duty "defending of TurkStream gas pipeline" 300km south-east of Sevastopol. Her claimed reason for being there may be significant and should not be taken at face value.  
+Jun 11 2023: Reports from Russian sources claiming that the Black Sea Fleet Vishnya class Intelligence Ship Priazovye, was attacked by several (possibly 6) maritime drones (USVs) in Southeast Black Sea. Later located to vicinity 43.064437°, 36.813334°. All USVs reported destroyed. Interestingly, they report that she was on duty "defending of TurkStream gas pipeline" 300km south-east of Sevastopol. Her claimed reason for being there may be significant and should not be taken at face value.  
 
-Jun 18: Russian Sevastopol-designed 'Sargan' USV, which is similar to Ukraine's 'maritime drones', displayed at St. Petersburg International Economic Forum (SPIEF).  
+Jun 18 2023: Russian Sevastopol-designed 'Sargan' USV, which is similar to Ukraine's 'maritime drones', displayed at St. Petersburg International Economic Forum (SPIEF).  
 
 ## Summer 2023 Counter-Offensives
 
-Mid-late June: Russian Navy applies deceptive camouflage to warships in Black Sea.  
+Mid-late June 2023: Russian Navy applies deceptive camouflage to warships in Black Sea.  
 
-Jul 11: 2 Ropucha class landing ships used in a civilian role ferrying civilian traffic across the Kerch Strait. Continues after Kerch Bridge attack on July 17.  
+Jul 11 2023: 2 Ropucha class landing ships used in a civilian role ferrying civilian traffic across the Kerch Strait. Continues after Kerch Bridge attack on July 17.  
 
-Jul 16: Ukrainian USVs attack Sevastopol. Reportedly none penetrated the harbour. Modified jet skis used. According to Mikhail Razvozhayev's Telegram channel, 2 were destroyed and another stopped by EW. 5 UAVs also employed. One Ukrainian USV known to have been in vicinity 43.060278°, 36.766944°.  
+Jul 16 2023: Ukrainian USVs attack Sevastopol. Reportedly none penetrated the harbour. Modified jet skis used. According to Mikhail Razvozhayev's Telegram channel, 2 were destroyed and another stopped by EW. 5 UAVs also employed. One Ukrainian USV known to have been in vicinity 43.060278°, 36.766944°.  
 
-Jul 17: Ukrainian USVs attack Kerch Bridge. Both spans of the road bridge seriously damaged.   
+Jul 17 2023: Ukrainian USVs attack Kerch Bridge. Both spans of the road bridge seriously damaged.   
 
-Jul 18: Black Sea Grain Initiative (BSGI) expires without renewal when Russia withdraws. Was expected.   
+Jul 18 2023: Black Sea Grain Initiative (BSGI) expires without renewal when Russia withdraws. Was expected.   
 
 ![Ukrainian SBU Sea Baby USV](/images/Ukraine-SBU-Sea-Baby-USV.jpg)  
 *Ukrainian SBU Sea Baby USV of the type involved in the Kerch Bridge attack.*  
 
 ## Post-Black Sea Grain Initiative
 
-Late-July: Repeated Russian missile and OWA-UAV attacks on Odesa and other Ukrainian controlled ports. High number of KITCHEN and STOOGE missiles noteworthy. Russia also suspected of sowing sea mines near shipping lanes to/from Odesa, possibly from fast jets using suitibly fused air-dropped bombs.  
+Late-July 2023: Repeated Russian missile and OWA-UAV attacks on Odesa and other Ukrainian controlled ports. High number of KITCHEN and STOOGE missiles noteworthy. Russia also suspected of sowing sea mines near shipping lanes to/from Odesa, possibly from fast jets using suitibly fused air-dropped bombs.  
 
-Jul 25: Reportedly, Russian Navy Project 22160 patrol ship 'Sergey Kotov' is attacked by two Ukrainian USVs. Attack unsuccessful. Subsequently on July 26 the UK MoD update noted that the ship had been deployed to the southern Black Sea, patrolling the shipping lane between the Bosphorus and Odesa.  
+Jul 25 2023: Reportedly, Russian Navy Project 22160 patrol ship 'Sergey Kotov' is attacked by two Ukrainian USVs. Attack unsuccessful. Subsequently on July 26 the UK MoD update noted that the ship had been deployed to the southern Black Sea, patrolling the shipping lane between the Bosphorus and Odesa.  
 
-Jul 28: Russian MoD prohibits small boats (pleasure boats, sailboats, inflatable boats, jet skis, wind surfers etc) from transiting Kerch Strait.  
+Jul 28 2023: Russian MoD prohibits small boats (pleasure boats, sailboats, inflatable boats, jet skis, wind surfers etc) from transiting Kerch Strait.  
 
-Jul 31/Aug 1: Russian MoD reports two patrol ships, Sergey Kotov & Vasily Bykov, tasked with "controling navigation" 183 nm SW of Sevastopol, were attacked. Location later determined to be in the vicinity of 42.117219°, 31.229180°. 3 USVs used. Meanwhile grain ships sailing to Odesa without apparent interuption.  
+Jul 31/Aug 1 2023: Russian MoD reports two patrol ships, Sergey Kotov & Vasily Bykov, tasked with "controling navigation" 183 nm SW of Sevastopol, were attacked. Location later determined to be in the vicinity of 42.117219°, 31.229180°. 3 USVs used. Meanwhile grain ships sailing to Odesa without apparent interuption.  
 
 ![Russian Navy Ropucha Class landing ship Olenegorsky Gornyak](/images/Russia-Ropucha-Class-Olenegorsky-Gornyak.jpg)  
 *Ukrainian maritime drone (USV) lines up an attack on the Russian Navy Ropucha Class landing ship Olenegorsky Gornyak, night of August 3-4. The attack inflicted major damage.*  
 
-Aug 3: Ukrainian USV destroyed by gunfire from Russian HIP helicopter, vicinity 43.060278°, 36.766944°. Possibly part of next day's attack on Novorossiysk.  
+Aug 3 2023: Ukrainian USV destroyed by gunfire from Russian HIP helicopter, vicinity 43.060278°, 36.766944°. Possibly part of next day's attack on Novorossiysk.  
 
-Aug 3-4: Russian Navy Ropucha Class landing ship Olenegorsky Gornyak struck by Ukrainian maritime drone (USV) outside Novorossiysk. Significant damage. Towed to Novorossiysk.  
+Aug 3-4 2023: Russian Navy Ropucha Class landing ship Olenegorsky Gornyak struck by Ukrainian maritime drone (USV) outside Novorossiysk. Significant damage. Towed to Novorossiysk.  
 
-Aug 5: Russian oil products tanker *'Sig'* hit by Ukrainian maritime drone (USV) south of Kerch Bridge. Ship significantly damaged.   
+Aug 5 2023: Russian oil products tanker *'Sig'* hit by Ukrainian maritime drone (USV) south of Kerch Bridge. Ship significantly damaged.   
 
-Aug 13: Russian Patrol Ship Vasily Bykov stopped and boarded the Palau flagged *Sukru Okan* General Cargo ship in Southern Black Sea as it sailed towards Ukraine. This is the first treported boarding following the termination of the Black Sea Grain Initiative (BSGI).   
+Aug 13 2023: Russian Patrol Ship Vasily Bykov stopped and boarded the Palau flagged *Sukru Okan* General Cargo ship in Southern Black Sea as it sailed towards Ukraine. This is the first treported boarding following the termination of the Black Sea Grain Initiative (BSGI).   
 
-Aug 14: Floating sea mines wash up at Costinești, near Constanța in Romania. One explodes on pier. Possibly laid by Russia in July.  
+Aug 14 2023: Floating sea mines wash up at Costinești, near Constanța in Romania. One explodes on pier. Possibly laid by Russia in July.  
 
-Aug 16 / 23: Videos of prototypes of AMMO Ukraine's 'Marichka' AUV revealed.  
+Aug 16 2023: Videos of prototypes of AMMO Ukraine's 'Marichka' AUV revealed.  
 
-Aug 18: Ukrainian USV attack on Russian arms transport Sparta-IV, escorted by Navy Pr.1135M KRIVAK-II Class frigate *Pytlivyy* and Pr.22160 Bykov Class patrol ship *Vasily Bykov* in eastern Black sea. Sparta-IV was returning from a voyage to Tartus in Syria, likely carrying military equipment. Attack unsuccessful.   
+Aug 18 2023: Ukrainian USV attack on Russian arms transport Sparta-IV, escorted by Navy Pr.1135M KRIVAK-II Class frigate *Pytlivyy* and Pr.22160 Bykov Class patrol ship *Vasily Bykov* in eastern Black sea. Sparta-IV was returning from a voyage to Tartus in Syria, likely carrying military equipment. Attack unsuccessful.   
 
-Aug 22: Engagements near Snake Island. Russian MoD publishes footage of a Ukrainian Willard Sea Force RHIB being attacked from an Su-30SM FLANKER-C.  
+Aug 22 2023: Engagements near Snake Island. Russian MoD publishes footage of a Ukrainian Willard Sea Force RHIB being attacked from an Su-30SM FLANKER-C.  
 
-Aug 24: Cross-beach commando raid by Ukrainian Special Forces on Cape Tarkhankut, western Crimea. The attack was preceded on Aug 23 by a strike on the S-400 air defense system there, reportedly including a Neptunre missile and elements launched from the sea.   
+Aug 24 2023: Cross-beach commando raid by Ukrainian Special Forces on Cape Tarkhankut, western Crimea. The attack was preceded on Aug 23 by a strike on the S-400 air defense system there, reportedly including a Neptunre missile and elements launched from the sea.   
 
-Mid-late Aug: Russia begins placing barriers to protect the portion of the Kerch Bridge which was attacked on July 17. Barges sunk on western approach. Bridge repairs continue.  
+Mid-late Aug 2023: Russia begins placing barriers to protect the portion of the Kerch Bridge which was attacked on July 17. Barges sunk on western approach. Bridge repairs continue.  
 
-Aug: Dolphin pens appear at the Southern Naval Base at Novoozerne, Crimea.  
+Aug 2023: Dolphin pens appear at the Southern Naval Base at Novoozerne, Crimea.  
 
-Aug 30: Russian Black Sea Fleet order roadstead at Balaklava closed to private boats until September 4.   
+Aug 30 2023: Russian Black Sea Fleet order roadstead at Balaklava closed to private boats until September 4.   
 
-Sep 1: Russian social media Reports that a Ukrainian USV (and possibly UAV) on Kerch Bridge was thwarted. The Pr.1135M KRIVAK-II Class frigate Pytlivyy may have been targeted, or otherwise involved. Unconfirmed.  
+Sep 1 2023: Russian social media Reports that a Ukrainian USV (and possibly UAV) on Kerch Bridge was thwarted. The Pr.1135M KRIVAK-II Class frigate Pytlivyy may have been targeted, or otherwise involved. Unconfirmed.  
 
 Aug-Sep 2023: Ukraine lands on and reclaims 'Boyko Towers' gas rigs/platforms in Black Sea.   
 
-Sep 13: Ukrainian strike on Sevastopol, reportedly with Storm Shadow / SCALP-EG cruise missiles. Pr.775 Ropucha class landing ship *Minsk* and Pr.636.3 Improved KILO Class submarine *Rostov-on-Don* (B-237) seriously damaged in dry dock.   
+Sep 13 2023: Ukrainian strike on Sevastopol, reportedly with Storm Shadow / SCALP-EG cruise missiles. Pr.775 Ropucha class landing ship *Minsk* and Pr.636.3 Improved KILO Class submarine *Rostov-on-Don* (B-237) seriously damaged in dry dock.   
 
 ![Major Ukrainian cruise missile attack on Sevastopol](/images/Russia-Ukraine-Attack-Sevastopol-Sep2023.jpg)  
 *Vessels in the dry dock in Sevastopol burning, September 13 2023.*  
@@ -238,66 +238,66 @@ Sep 13: Ukrainian strike on Sevastopol, reportedly with Storm Shadow / SCALP-EG 
 ![Major Ukrainian cruise missile attack on Sevastopol](/images/Russia-Ukraine-Attack-Sevastopol-Sep2023-Kilo.jpg)  
 *Damage to Improved-KILO Class submarine Rostov-on-Don.*  
 
-Sep 13-14: Ukrainian USV attacks target Russian tanker Yaz and weapons transport Ursa Major in Black Sea. Russian MoD states that 11 USVs were destroyed, 3 by Pr.22160 Bykov Class patrol ship *Vasily Bykov*, 3 by naval aviation (likely helicopters) and 5 by Pr.22160 Bykov Class patrol ship *Sergey Kotov*.   
+Sep 13-14 2023: Ukrainian USV attacks target Russian tanker Yaz and weapons transport Ursa Major in Black Sea. Russian MoD states that 11 USVs were destroyed, 3 by Pr.22160 Bykov Class patrol ship *Vasily Bykov*, 3 by naval aviation (likely helicopters) and 5 by Pr.22160 Bykov Class patrol ship *Sergey Kotov*.   
 
-Sep 14: USV attack on Pr.1239 Bora Class missile corvette *Samum*, reportedly with experimental 'semi-submersible' USVs (x2). Subsequently reported that SBU Sea Baby and Mamai USVs had laid seabed mines which the ship, plus a minesweeper, sailed over.   
+Sep 14 2023: USV attack on Pr.1239 Bora Class missile corvette *Samum*, reportedly with experimental 'semi-submersible' USVs (x2). Subsequently reported that SBU Sea Baby and Mamai USVs had laid seabed mines which the ship, plus a minesweeper, sailed over.   
 
-Mid-Late Sep: Increased Ukrainian missile and OWA-UAV (one way attack aerial drones) attacks on Black Sea Fleet targets, including major facilities in Sevastopol on Sep 20 and the main HQ building on Sep 22.  
+Mid-Late Sep 2023: Increased Ukrainian missile and OWA-UAV (one way attack aerial drones) attacks on Black Sea Fleet targets, including major facilities in Sevastopol on Sep 20 and the main HQ building on Sep 22.  
 
-Sept 20: Ukrainian cruise missile strike on Black Sea Fleet installations near Sevastopol.   
+Sept 20 2023: Ukrainian cruise missile strike on Black Sea Fleet installations near Sevastopol.   
 
-Sept 20: Togo-flagged merchant ship 'Seama' hit by floating mine in Danube anchorage, 12 miles offshore from Sulina area of Romania.  
+Sept 20 2023: Togo-flagged merchant ship 'Seama' hit by floating mine in Danube anchorage, 12 miles offshore from Sulina area of Romania.  
 
-Sept 22: Ukrainian Storm Shadow missiles strike Russian Black Sea Fleet headquarters in Sevastopol.  
+Sept 22 2023: Ukrainian Storm Shadow missiles strike Russian Black Sea Fleet headquarters in Sevastopol.  
 
-Oct: Russian Navy submarine operations moved almost entirely to Novorossiysk. After missile strikes few high-value warships visit Sevastopol and stay only for short periods.  
+Oct 2023: Russian Navy submarine operations moved almost entirely to Novorossiysk. After missile strikes few high-value warships visit Sevastopol and stay only for short periods.  
 
-Oct 5: Turkish flagged general cargo ship 'Kafkametler' hit a sea mine while waiting outside the entrance to the Sulina Canal, Romania.  
+Oct 5 2023: Turkish flagged general cargo ship 'Kafkametler' hit a sea mine while waiting outside the entrance to the Sulina Canal, Romania.  
 
-Oct 8: Attack on Balticconnector gas pipeline and nearby submarine communication cable (SCC) in Gulf of Finland. Attribution to be confirmed.  
+Oct 8 2023: Attack on Balticconnector gas pipeline and nearby submarine communication cable (SCC) in Gulf of Finland. Attribution to be confirmed.  
 
-Oct 11: Russian Navy Pr.22160 patrol ship 'Pavel Derzhavin' reportedly hit Russian mine outside Sevastopol harbour. Unconfirmed.  
+Oct 11 2023: Russian Navy Pr.22160 patrol ship 'Pavel Derzhavin' reportedly hit Russian mine outside Sevastopol harbour. Unconfirmed.  
 
-Oct 13: Ukrainian maritime drones, likely USVs, attack Russian warships outside Sevastopol. Buyan-M corvette reportedly damaged with sources on both sides but no official confirmations.   
+Oct 13 2023: Ukrainian maritime drones, likely USVs, attack Russian warships outside Sevastopol. Buyan-M corvette reportedly damaged with sources on both sides but no official confirmations.   
 
-Oct 16: Liberian flagged tanker 'Ali Najafov' coming from Georgia, struck a mine in the region near Bystroe Canal
+Oct 16 2023: Liberian flagged tanker 'Ali Najafov' coming from Georgia, struck a mine in the region near Bystroe Canal
 
-Oct 24: Russian MoD reports that at about 4 o'clock Moscow time, in the northern part of the Black Sea, 3 unmanned boats of the Ukrainian Navy were detected. Russian forces responded, results unclear.  
+Oct 24 2023: Russian MoD reports that at about 4 o'clock Moscow time, in the northern part of the Black Sea, 3 unmanned boats of the Ukrainian Navy were detected. Russian forces responded, results unclear.  
 
-Oct 25: Ukraine reports that Russian naval aircraft laid 'explosive devices' in shipping lane to/from Odesa.  
+Oct 25 2023: Ukraine reports that Russian naval aircraft laid 'explosive devices' in shipping lane to/from Odesa.  
 
-Oct 27: Russian Pr.23040G minesweeper 'Vladimir Kozitsky' destroyed by explosion in Sevastopol Bay. Subsequenty attributed to a Ukrainian SBU 'Sea Baby' USV.  
+Oct 27 2023: Russian Pr.23040G minesweeper 'Vladimir Kozitsky' destroyed by explosion in Sevastopol Bay. Subsequenty attributed to a Ukrainian SBU 'Sea Baby' USV. 
 
-Nov 4: Brand new Russian Pr.22800 Karakurt class corvette 'Askold' struck by Ukrainian missiles at shipyard in Kerch.  
+Nov 4 2023: Brand new Russian Pr.22800 Karakurt class corvette 'Askold' struck by Ukrainian missiles at shipyard in Kerch.  
 
-Nov 10: Liberian flagged merchant ship KMAX Ruler hit by Russian anti-radiation missile in port of Odesa. The missile was likely a AS-17 KRYPTON (Kh-31).  
+Nov 10 2023: Liberian flagged merchant ship KMAX Ruler hit by Russian anti-radiation missile in port of Odesa. The missile was likely a AS-17 KRYPTON (Kh-31).  
 
-Nov 10: Ukrainian maritime drones (USVs) operated by HUR hit two Russian Navy landing craft in Chornomors'ke, northern Crimea. 1 x Pr.11770 Serna Class and 1 x Pr.1176 Ondatra Class.  
+Nov 10 2023: Ukrainian maritime drones (USVs) operated by HUR hit two Russian Navy landing craft in Chornomors'ke, northern Crimea. 1 x Pr.11770 Serna Class and 1 x Pr.1176 Ondatra Class.  
 
-Nov 16: Liberian flagged Merchant ship 'Georgia S' struck by floating mine in Northwestern Black Sea.   
+Nov 16 2023: Liberian flagged Merchant ship 'Georgia S' struck by floating mine in Northwestern Black Sea.   
 
-Nov 22: Ukrainian HUR Magura-5 USV washes up on a beach on the Western side of Crimea. On November 25 Russia releases video footage of Su-30SM FLANKER aircraft strafing a small boat or USV off Crimea.   
+Nov 22 2023: Ukrainian HUR Magura-5 USV washes up on a beach on the Western side of Crimea. On November 25 Russia releases video footage of Su-30SM FLANKER aircraft strafing a small boat or USV off Crimea.   
 
-Nov 27: Powerful storm batters the region, particularly affecting Crimea. Harbor defenses at Sevastopol and barriers at Kerch damaged. Dolphins pens at Sevastopol harbour apparently destroyed, later replaced. Reports of one boat, possibly a Raptor assault boat, sunk.  
+Nov 27 2023: Powerful storm batters the region, particularly affecting Crimea. Harbor defenses at Sevastopol and barriers at Kerch damaged. Dolphins pens at Sevastopol harbour apparently destroyed, later replaced. Reports of one boat, possibly a Raptor assault boat, sunk.  
 
-Dec 5: Panama flagged ship 'Vyssos' hit a mine close to the entry to Bystroe channel.   
+Dec 5 2023: Panama flagged ship 'Vyssos' hit a mine close to the entry to Bystroe channel.   
 
-Dec 6: Russian SU-24M FENCER-D strike aircraft shot down over Black Sea near Snake Island, reportedly by a Ukrainian air defense missile (possibly Patriot). This is the first time Ukraine has had the reach to achieve this. This appears to have deterred further Russian minelaying efforts in the Black Sea.  
+Dec 6 2023: Russian SU-24M FENCER-D strike aircraft shot down over Black Sea near Snake Island, reportedly by a Ukrainian air defense missile (possibly Patriot). This is the first time Ukraine has had the reach to achieve this. This appears to have deterred further Russian minelaying efforts in the Black Sea.  
 
-Dec 14: Russian company KMZ reveals its Dandelion USV, which reportedly will be deployed in combat in the Black Sea. The vehicle appears similar to Ukrainian types.  
+Dec 14 2023: Russian company KMZ reveals its Dandelion USV, which reportedly will be deployed in combat in the Black Sea. The vehicle appears similar to Ukrainian types.  
 
-Dec 11-18: Russian Navy adds new boom defenses added to Southern Navy Base in Novoozerne, Crimea.  
+Dec 11-18 2023: Russian Navy adds new boom defenses added to Southern Navy Base in Novoozerne, Crimea.  
 
-Dec 24: Ukraine's SBU reveal the 'Kozak Mamai' USV previously used in the attacks on the Ropucha Class landing ship Olenegorsky Gornyak and tanker Sig.  
+Dec 24 2023: Ukraine's SBU reveal the 'Kozak Mamai' USV previously used in the attacks on the Ropucha Class landing ship Olenegorsky Gornyak and tanker Sig.  
 
-Dec 25-26: Ukraine hits Russian Ropucha Class landing ship *Novocherkassk* in the port of Feodosia, Crimea. Ship caught fire, seriously damaged likely write-off. Initial evidence suggests that she sunk at the pier.  
+Dec 25-26 2023: Ukraine hits Russian Ropucha Class landing ship *Novocherkassk* in the port of Feodosia, Crimea. Ship caught fire, seriously damaged likely write-off. Initial evidence suggests that she sunk at the pier.  
 
 ![Ukrainian attack on Crimea](/images/Attack-Russian-ship-Novocherkassk-in-Feodosia-Crimea.jpg)  
 *Novocherkassk on fire in Feodosia, December 26 2023*  
 
-Dec 28-30: Russian Navy Pr.205P STENKA Class patrol boat observed sunken at pier in Sevastopol. Reputedly hit by a Ukrainian USV, see possible related attack below.   
+Dec 28-30 2023: Russian Navy Pr.205P STENKA Class patrol boat observed sunken at pier in Sevastopol. Reputedly hit by a Ukrainian USV, see possible related attack below.   
 
-Dec 30: Russian appointed Governor of Sevastopol, Mikhail Razvozhayev, reported that Russian forces repelled a surface drone 3km from Sevastopol. The USV was apparently destroyed by helicopter. Possibly related to video released on Jan 1 2024 showing SBU 'Sea Baby' USVs firing rockets in Sevastopol Bay.  
+Dec 30 2023: Russian appointed Governor of Sevastopol, Mikhail Razvozhayev, reported that Russian forces repelled a surface drone 3km from Sevastopol. The USV was apparently destroyed by helicopter. Possibly related to video released on Jan 1 2024 showing SBU 'Sea Baby' USVs firing rockets in Sevastopol Bay.  
 
 ## 2024
 
@@ -898,6 +898,17 @@ _The Russian corvette Merkury was completelty destroyed_
 ![Russian Rubin Class FSB patrol ship sunk](/images/Ukraine-USV-Bemghazi-droneview.jpg) 
 _View from a Ukrainian USV as it approaches Angara. The ship's engine room was destroyed and the vessel disabled._
 
+Nov 27 2026: Speaking in Severodvinsk, Russian president Putin stated that Russia will continue to allocate significant financial resources to naval forces.
+
+Late Nov / Early Dec 2026: Second Russian convoy in Mediterranean, escorted by the Pr.22350 frigate Admiral Golovko, turned back and returned to Baltic following Benghazi attack. 
+
+Dec 1 2026: Ukrainian strike drones (OWA-UAVs) attack port of Azov. Several ships reported hit.
+
+Dec 4 2026: Ukraine’s HUR damaged a Russian FSB Pr.14310 “Mirazh” patrol boat, and oil-loading equipment and fuel storage tanks at Russia’s Port of Temryuk
+
+Dec 15 2026: Ro-Ro cargo ship _Lider İlyas_ (IMO: 7908445) hit by aerial drones (OWA-UAVs) off Tuapse in the Black Sea. Likely Ukrainian attack.
+
+Dec 19 2026: Russian aerial drones (OWA-UAVs) struck three merchant ships off Romania's Black Sea coast. _Oris Sofi_ (IMO: 8920282), _GMA Sultan_ (IMO: 9115406), and _Queen B II_ (IMO: 9430090).
 
 ...To be continued.  
 
