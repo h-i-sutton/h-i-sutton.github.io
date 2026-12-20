@@ -611,6 +611,8 @@ Dec 19 2025: Ukraine strikes Russian gas platforms in Caspian Sea with UAVs.
 
 Dec 19 2025: Russian FSB border guard Pr.22460 Rubin-class patrol boat *Rasul Gamzatov* (511) hit by Ukrainian UAVs in Caspian Sea.  
 
+## 2026
+
 Jan 8 2026: Palau-flagged tanker *Elbus* (IMO: 9290385) heading to Novorossiysk hit by aerial drone off Turkish coast in Black Sea. 
 
 Jan 9 2026: Russian drones hit two merchant ships off Odesa coast. *Ladonna* (IMO: 9107033) and *Wael K* (IMO: 9001148)
