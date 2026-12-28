@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Cuban Navy underwater drone"
-date: "2026-12-28 09:00:00"
+date: "2026-12-28 06:00:00"
 excerpt: |- 
   <br clear="right"/><a href="/Cuban-Underwater-Drone.html"><img align="left" loading="lazy" src="/images/Cuba-underwater-drone-317.jpg"/></a> ![Flag](/images/flag_cuba.jpg) Saab’s take on a large autonomous underwater vehicle (AUV) has a particularly Swedish twist. The company’s LUUV design (large uncrewed underwater vehicle) is designed to still be compact enough to be launched and recovered from the next generation A-26 Bleklinge class submarine...<br/>[Read More &gt;....](/Cuban-Underwater-Drone.html "READ MORE")<br clear="left"/>
 ---
