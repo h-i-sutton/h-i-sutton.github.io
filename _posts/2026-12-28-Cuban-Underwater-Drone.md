@@ -8,7 +8,7 @@ excerpt: |-
 
 ![Cuban Navy underwater drone Uncrewed Underwatrer Vehiclel](/images/Cuba-underwater-drone-profile.jpg) 
 
-![Flag](/images/flag_cuba.jpg) The United States has attacked Cuba today, with the American President citing various Cuban aerial and ‘amphibious’ [sic – probably means naval] drones. The presidents tweet was accompanied by a photo which appears to show a Cuban underwater drone.
+![Flag](/images/flag_cuba.jpg) The United States has attacked Cuba today, with the American President citing various Cuban aerial and ‘amphibious’ (sic – probably means naval) drones. The presidents tweet was accompanied by a photo which appears to show a Cuban underwater drone.
 
 There is no universe where the Cuban Navy poses a credible threat to the United States. That being said, the underwater drone is interesting. 
 
