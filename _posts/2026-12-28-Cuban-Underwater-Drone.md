@@ -18,6 +18,8 @@ It is approximately torpedo sized with impact fuses in the bow and a relatively 
 
 The Cuban Navy has been in terminal decay of decades and, in a desire for self-sufficiency, has built all manner of Heath-Robinson weapons including a midget submarine, [swimmer delivery vehicles](https://www.hisutton.com/Cuban_Navy_SDV.html) and inshore [torpedo boats](https://www.hisutton.com/Cuba-Torpedo-Boat-2024-10.html). This UUV is much of the same.
 
+![Cuban Navy underwater drone Uncrewed Underwatrer Vehiclel](/images/Cuba-underwater-drone-2.jpg) 
+
 ____________________________________________________
 
 **Related articles**  [(Full index of popular Covert Shores articles)]({% post_url 2017-11-08-Covert_Shores_Articles %} "Full index of popular Covert Shores articles")  
