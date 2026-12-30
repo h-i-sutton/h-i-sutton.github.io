@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "World Survey Of Underwater Attack Drones (OWA-AUVs)"
+title: "World Survey Of Underwater Attack Drones (OWA-UUVs)"
 date: "2026-12-30 02:00:00"
 excerpt: |-
   **UPDATED:** _Originally Posted 3rd Jan 2024_<br clear="right"/><a href="/Guide-To-Underwater-Attack-Drones.html"><img align="left" loading="lazy" src="/images/World-Weaponized-AUV-317.jpg"/></a> ![Flag Ukraine](/images/flag_ukraine.jpg) ![Flag Denmark](/images/Flag_Denmark.jpg) ![Flag Iran](/images/flag_iran.jpg) ![Flag](/images/flag_nork.jpg) ![Flag Russia](/images/flag_russia.jpg) ![Flag Cuba](/images/flag_cuba.jpg) ![Flag Vietnam](/images/flag_vietnam.jpg) ![Flag Hamas](/images/Flag_Hamas.jpg) A new trend in naval warfare are one-way-attack autonomous underwater vehicles (OWA-AUVs). These weaponized underwater vehicles combine the range and autonomy of AUVs with a warhead similar to a torpedo. <br/><br/>It is an area where the major powers, and the West in general, is lagging...<br/>[Read More &gt;....](/Guide-To-Underwater-Attack-Drones.html "READ MORE")<br clear="left"/>
@@ -14,7 +14,7 @@ excerpt: |-
 *CLICK to Enlarge.*  
 
 # World Survey Of Underwater Attack Drones (OWA-AUVs)
-![Flag Ukraine](/images/flag_ukraine.jpg) ![Flag Denmark](/images/Flag_Denmark.jpg) ![Flag Iran](/images/flag_iran.jpg) ![Flag](/images/flag_nork.jpg) ![Flag Russia](/images/flag_russia.jpg) ![Flag Cuba](/images/flag_cuba.jpg) ![Flag Vietnam](/images/flag_vietnam.jpg) ![Flag Cuba](/images/flag_cuba.jpg) ![Flag Hamas](/images/Flag_Hamas.jpg) A new trend in naval warfare are one-way-attack autonomous underwater vehicles (OWA-AUVs). In general OWA-AUVs are weaponized underwater vehicles which combine the range and autonomy of AUVs with a warhead like a torpedo. They are slow so mainly to be used against relatively static targets, such as ships in port or at anchor, or offshore infrastructure.  
+![Flag Ukraine](/images/flag_ukraine.jpg) ![Flag Denmark](/images/Flag_Denmark.jpg) ![Flag Iran](/images/flag_iran.jpg) ![Flag](/images/flag_nork.jpg) ![Flag Russia](/images/flag_russia.jpg) ![Flag Cuba](/images/flag_cuba.jpg) ![Flag Vietnam](/images/flag_vietnam.jpg) ![Flag Cuba](/images/flag_cuba.jpg) ![Flag Hamas](/images/Flag_Hamas.jpg) A new trend in naval warfare are one-way-attack autonomous underwater vehicles (OWA-UUVs). In general OWA-UUVs are weaponized underwater vehicles which combine the range and autonomy of AUVs (Autonomous underwater vehicle, also slightly broader as here; UUV - uncrewed underwater vehicle) with a warhead like a torpedo. They are slow so mainly to be used against relatively static targets, such as ships in port or at anchor, or offshore infrastructure.  
 
 Several countries and non-state actors are already operating them. Like many aspects of unconventional naval warfare it’s an area where the major powers, and the West in general, is lagging.   
 
