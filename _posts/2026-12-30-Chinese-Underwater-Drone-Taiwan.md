@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Chinese Underwater Drone Found on Taiwanese Beach"
-date: "2026-10-26 00:01:00"
+date: "2026-12-30 00:01:00"
 excerpt: |-
   <br clear="right"/><a href="/Chinese-Underwater-Drone-Taiwan.html"><img align="left" loading="lazy" src="/images/China-UUV-Taiwan-20261227-317.jpg"/></a> ![Flag China](/images/flag_China.jpg) ![Flag](/images/flag_taiwan.jpg) In the early hours of 27th December 2026 troops from Taiwan’s 7th Coastal Patrol Team of the Kinmen recovered a Chinese underwater drone (AUV – autonomous underwater vehicle) on a beach on the Penghu Islands in the Taiwan Strait.<br/><br/>The closest match is the **TH-B600** model, built under China’s Blue Ocean Strategy...<br/>[Read More &gt;....](/Chinese-Underwater-Drone-Taiwan.html "READ MORE")<br clear="left"/>
 ---
